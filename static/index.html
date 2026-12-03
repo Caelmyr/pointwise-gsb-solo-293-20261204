@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CoherenceCross | Spectral section workbench</title>
+<link rel="stylesheet" href="/static/style.css">
+<script src="/static/app.js" defer></script>
+</head>
+<body>
+<header class="header">
+  <div class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+  <div><h1>CoherenceCross</h1><p>Spectral section workbench</p></div>
+  <span class="health" id="health" role="status">Connecting</span>
+</header>
+<div class="workspace">
+  <aside class="sources">
+    <section>
+      <h2>Original acquisitions</h2>
+      <form id="source-form">
+        <label class="file-field">Original camera ZIP<input id="source-file" type="file" accept=".zip" required></label>
+        <label class="row"><input id="witness-mode" type="checkbox"> Import as independent witness</label>
+        <div class="row"><button class="quiet" id="inspect-original" type="button">Inspect ZIP</button><button class="outline" type="submit">Retain original</button></div>
+      </form>
+      <div id="library" class="library" aria-label="Retained originals"></div>
+    </section>
+    <section>
+      <h2>Teaching originals</h2>
+      <div id="demos" class="examples"></div>
+    </section>
+    <details>
+      <summary>Portable cases</summary>
+      <form id="exchange-form">
+        <label class="file-field">Case exchange ZIP<input id="exchange-file" type="file" accept=".zip" required></label>
+        <div class="row"><button class="quiet" type="button" id="check-exchange">Verify</button><button class="outline" type="submit">Restore</button></div>
+      </form>
+    </details>
+  </aside>
+  <main>
+    <section class="opening" id="opening">
+      <h2>Open a spectrum</h2>
+      <p>Import a native spectrometer acquisition or open a procedural teaching original.</p>
+      <button id="quick-open" class="solid" type="button">Open two-plane laminate</button>
+    </section>
+    <section id="case" hidden>
+      <div class="headline">
+        <div><div class="classification" id="case-role"></div><h2 id="case-title"></h2><p id="case-info"></p></div>
+        <div class="row"><button id="verify-original" class="quiet" type="button">Verify original</button><a id="download-original" class="outline">Original ZIP</a></div>
+      </div>
+      <div class="bench" id="camera-bench">
+        <div class="preview">
+          <div class="preview-header"><h3 id="figure-title">Depth section</h3><p id="figure-unit"></p></div>
+          <div class="figure">
+            <canvas id="plot" width="760" height="388" aria-label="Measured optical section plot"></canvas>
+            <div id="table-wrap" hidden><table id="observation-table"></table></div>
+            <p id="empty-plot" hidden></p>
+          </div>
+          <div id="quick-metrics" class="metrics"></div>
+        </div>
+        <section class="control">
+          <h3>Measurement</h3>
+          <form id="measure">
+            <label>Operation<select id="operations"></select></label>
+            <label id="second-group" hidden>Second camera original<select id="second-camera"></select></label>
+            <label id="station-group">A-line station<input id="station" type="number" value="0" min="0" max="0" step="1"></label>
+            <label id="bin-group" hidden>Spectral detector column<input id="detector-column" type="number" min="0" step="1"></label>
+            <details>
+              <summary>Optical settings</summary>
+              <label>Measurement settings JSON<textarea id="settings" rows="5">{}</textarea></label>
+            </details>
+            <button class="solid" type="submit" id="measure-button">Run measurement</button>
+          </form>
+          <form class="save" id="save">
+            <label>Reading name<input id="reading-name" maxlength="135" placeholder="Name this reading" required></label>
+            <button class="outline" type="submit">Save reading</button>
+          </form>
+        </section>
+      </div>
+      <section id="witness-bench" class="detail-grid" hidden>
+        <form id="witness-measure"><label>Independent witness measurement<select id="witness-operation"></select></label>
+          <details><summary>Original measurement settings</summary><label>Witness settings JSON<textarea id="witness-settings" rows="4">{}</textarea></label></details>
+          <button type="submit" class="solid">Read independent witness</button>
+        </form>
+        <pre id="witness-result"></pre>
+      </section>
+      <div id="case-details" class="detail-grid">
+        <section id="readings-block"><div class="detail-header"><h3>Saved readings</h3><a id="export-exchange" class="quiet">Export case</a></div><div id="readings" class="library"></div>
+          <div id="reading-tools" class="row" hidden><a id="reading-csv" class="quiet">Download CSV</a><a id="reading-figure" class="quiet">Download figure</a><button id="verify-reading" type="button" class="quiet">Verify replay</button></div></section>
+        <section><h3>Original members</h3><div id="assets" class="assets"></div><div id="witness-panel"><label>Associate witness<select id="case-witness"></select></label><button class="quiet" id="associate-witness" type="button">Associate</button><p id="witnesses"></p></div></section>
+      </div>
+      <details id="raw-details" class="raw-detail"><summary>Measurement data</summary><pre id="raw-data"></pre></details>
+    </section>
+  </main>
+</div>
+<div id="notify" role="status" aria-live="polite"></div>
+</body>
+</html>

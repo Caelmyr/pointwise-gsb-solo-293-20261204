@@ -1,0 +1,16 @@
+name: coherecross-293
+services:
+  inspection:
+    build:
+      context: .
+      network: none
+    image: coherecross:293
+    network_mode: bridge
+    init: true
+    ports:
+      - "127.0.0.1:${COHERECROSS_HOST_PORT:-20793}:8080"
+    volumes:
+      - originals:/workbench
+volumes:
+  originals:
+    name: ${COHERECROSS_VOLUME:-coherecross-293-originals}
