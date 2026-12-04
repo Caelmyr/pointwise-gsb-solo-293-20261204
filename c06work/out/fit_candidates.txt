@@ -1,0 +1,25 @@
+return actual angle: 18.5
+coverage shape (72, 1024) unique [    0 65535]
+  coverage row 11: supported spectral bins=1024/1024
+  coverage row 12: supported spectral bins=1024/1024
+  coverage row 24: supported spectral bins=1024/1024
+  coverage row 25: supported spectral bins=1024/1024
+  coverage row 26: supported spectral bins=1024/1024
+  coverage row 27: supported spectral bins=1024/1024
+
+main N1 reference col11 A = 0.412000
+
+=== return fits at candidate columns (angle 18.5, e=.00057, tol [.235,.280]) ===
+col 11: first=0.199683 second=0.603353 B=0.403670 resid=1.37e-03 d=0.259779 interval=[0.241349,0.276985] width=0.0356 n=1.5860 -> measured entire physical interval lies inside material tolerance
+col 12: first=0.200085 second=0.603756 B=0.403670 resid=1.36e-03 d=0.259778 interval=[0.241348,0.276984] width=0.0356 n=1.5860 -> measured entire physical interval lies inside material tolerance
+col 24: first=0.199103 second=0.605987 B=0.406884 resid=1.35e-03 d=0.203987 interval=[0.179830,0.225572] width=0.0457 n=2.0197 -> measured entire physical interval lies outside material tolerance
+col 25: first=0.198560 second=0.605445 B=0.406886 resid=1.38e-03 d=0.203959 interval=[0.179797,0.225546] width=0.0457 n=2.0200 -> measured entire physical interval lies outside material tolerance
+col 26: first=0.197959 second=0.604845 B=0.406885 resid=1.30e-03 d=0.203965 interval=[0.179805,0.225553] width=0.0457 n=2.0200 -> measured entire physical interval lies outside material tolerance
+
+=== B6x receipt inventory vs actual member bytes ===
+B61: all inventory hashes match=True zipsha=dc548174fbb64d23 receipt_list_len=5
+B62: all inventory hashes match=True zipsha=d4909f44be2569f4 receipt_list_len=5
+B63: all inventory hashes match=True zipsha=4775b87d744501f9 receipt_list_len=5
+B64: all inventory hashes match=True zipsha=289de33e6f089f56 receipt_list_len=5
+B65: all inventory hashes match=True zipsha=7d5f2e888129b2e1 receipt_list_len=5
+B66: all inventory hashes match=True zipsha=77952976442318f1 receipt_list_len=5

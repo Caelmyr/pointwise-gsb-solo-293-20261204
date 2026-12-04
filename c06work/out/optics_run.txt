@@ -1,0 +1,85 @@
+== main: straight-reference-main.zip sha=88a1e8187b57c49d req=0 actual=0 shape=(72, 1024) coverage_frac=1.0000
+== north-arm: current-physical-arm-north.zip sha=9f267c0340099f15 req=21.75 actual=21.75 shape=(72, 1024) coverage_frac=0.5000
+== south-arm: current-physical-arm-south.zip sha=d7480b6a2aa0ece5 req=-22.25 actual=-22.25 shape=(72, 1024) coverage_frac=0.5000
+== return: independent-buried-registration-return.zip sha=564da8d0edf02800 req=20 actual=18.5 shape=(72, 1024) coverage_frac=0.5000
+== pos20: measured-positive-angle.zip sha=1666d39f02bdf289 req=20 actual=20 shape=(72, 1024) coverage_frac=0.5000
+== neg20: measured-negative-angle.zip sha=11fe356346e36bf4 req=-20 actual=-20 shape=(72, 1024) coverage_frac=0.5000
+== low4: measured-turn-reference-low-angle.zip sha=7efbea49f55b7abe req=4 actual=4 shape=(72, 1024) coverage_frac=1.0000
+
+=== fit_layer_delays at the four registered stations (default workbench controls) ===
+main       N1 col=11 first=0.199683 second=0.611683 A/Bgap=0.412000 resid=1.37e-03 cov=1.000
+main       N2 col=27 first=0.197307 second=0.609307 A/Bgap=0.412000 resid=1.40e-03 cov=1.000
+main       S1 col=46 first=0.183837 second=0.584836 A/Bgap=0.400999 resid=1.35e-03 cov=1.000
+main       S2 col=61 first=0.186843 second=0.615842 A/Bgap=0.429000 resid=1.34e-03 cov=1.000
+north-arm  N1 col=11 first=0.199683 second=0.599891 A/Bgap=0.400208 resid=4.90e-06 cov=1.000
+north-arm  N2 col=27 first=0.197307 second=0.597904 A/Bgap=0.400597 resid=4.93e-06 cov=1.000
+north-arm  S1 col=46 NOT QUALIFIED None bins=0 cov=0.0
+north-arm  S2 col=61 NOT QUALIFIED None bins=0 cov=0.0
+south-arm  N1 col=11 NOT QUALIFIED None bins=0 cov=0.0
+south-arm  N2 col=27 NOT QUALIFIED None bins=0 cov=0.0
+south-arm  S1 col=46 first=0.183837 second=0.573226 A/Bgap=0.389389 resid=4.94e-06 cov=1.000
+south-arm  S2 col=61 first=0.186843 second=0.600957 A/Bgap=0.414114 resid=4.95e-06 cov=1.000
+return     N1 col=11 first=0.199683 second=0.603353 A/Bgap=0.403670 resid=1.37e-03 cov=1.000
+return     N2 col=27 first=0.197307 second=0.600977 A/Bgap=0.403670 resid=1.40e-03 cov=1.000
+return     S1 col=46 NOT QUALIFIED None bins=0 cov=0.0
+return     S2 col=61 NOT QUALIFIED None bins=0 cov=0.0
+pos20      N1 col=11 first=0.199683 second=0.601659 A/Bgap=0.401977 resid=1.37e-03 cov=1.000
+pos20      N2 col=27 first=0.197307 second=0.599612 A/Bgap=0.402305 resid=1.40e-03 cov=1.000
+pos20      S1 col=46 NOT QUALIFIED None bins=0 cov=0.0
+pos20      S2 col=61 NOT QUALIFIED None bins=0 cov=0.0
+neg20      N1 col=11 NOT QUALIFIED None bins=0 cov=0.0
+neg20      N2 col=27 NOT QUALIFIED None bins=0 cov=0.0
+neg20      S1 col=46 first=0.183837 second=0.575390 A/Bgap=0.391553 resid=1.36e-03 cov=1.000
+neg20      S2 col=61 first=0.186843 second=0.603738 A/Bgap=0.416895 resid=1.34e-03 cov=1.000
+low4       N1 col=11 first=0.199683 second=0.611271 A/Bgap=0.411588 resid=1.37e-03 cov=1.000
+low4       N2 col=27 first=0.197307 second=0.608908 A/Bgap=0.411602 resid=1.40e-03 cov=1.000
+low4       S1 col=46 first=0.183837 second=0.584448 A/Bgap=0.400611 resid=1.35e-03 cov=1.000
+low4       S2 col=61 first=0.186843 second=0.615346 A/Bgap=0.428503 resid=1.34e-03 cov=1.000
+
+=== material-angle pairings (tolerance [0.235,0.280], error default .00057) ===
+
+-- main+pos20 ALL default sites (second actual angle 20)
+   N1  A=0.412000 B=0.401977 beta=20.0 d=0.2641002155422816 interval=[0.24862896298515086, 0.27871398684653037] n=1.5600148538372152 -> measured entire physical interval lies inside material tolerance
+   N2  A=0.412000 B=0.402305 beta=20.0 d=0.2597867417439952 interval=[0.24403563354469734, 0.2746359625620081] n=1.5859162324216385 -> measured entire physical interval lies inside material tolerance
+
+-- main+pos20 ALL default sites FAILED: TypeError: unsupported format string passed to NoneType.__format__
+
+-- main+neg20 ALL default sites (second actual angle -20)
+
+-- main+neg20 ALL default sites FAILED: TypeError: unsupported format string passed to NoneType.__format__
+
+-- main+low4 ALL default sites (second actual angle 4)
+   N1  A=0.412000 B=0.411588 beta=4.0 d=0.2640715599493578 interval=[0.0, 0.5125274352728376] n=1.5601841380668957 -> too little measured optical sensitivity to establish the material depth
+   N2  A=0.412000 B=0.411602 beta=4.0 d=0.2596785836081451 interval=[0.0, 0.5102809223913625] n=1.5865767787821805 -> too little measured optical sensitivity to establish the material depth
+   S1  A=0.400999 B=0.400611 beta=4.0 d=0.2527921102409863 interval=[0.0, 0.5017024380021143] n=1.5862798532290296 -> too little measured optical sensitivity to establish the material depth
+   S2  A=0.429000 B=0.428503 beta=4.0 d=0.2958728794249875 interval=[0.0, 0.5370630642628993] n=1.4499458472750373 -> too little measured optical sensitivity to establish the material depth
+
+-- main+return ALL default sites (second actual angle 18.5)
+   N1  A=0.412000 B=0.403670 beta=18.5 d=0.2597789660023234 interval=[0.2413492845627483, 0.2769850992301255] n=1.5859646586778877 -> measured entire physical interval lies inside material tolerance
+   N2  A=0.412000 B=0.403670 beta=18.5 d=0.25977218994854706 interval=[0.24134199254490546, 0.2769787428229522] n=1.5860050715256881 -> measured entire physical interval lies inside material tolerance
+
+-- main+return ALL default sites FAILED: TypeError: unsupported format string passed to NoneType.__format__
+
+-- main+north N1,N2 same cols (second actual angle 21.75)
+   N1  A=0.412000 B=0.400208 beta=21.75 d=0.2641055168693783 interval=[0.2510151386278769, 0.27657702048671917] n=1.5599835400308475 -> measured entire physical interval lies inside material tolerance
+   N2  A=0.412000 B=0.400597 beta=21.75 d=0.2597731349630997 interval=[0.2464462022901702, 0.2724489542535746] n=1.5859993018841376 -> measured entire physical interval lies inside material tolerance
+
+-- main+south S1,S2 same cols (second actual angle -22.25)
+   S1  A=0.400999 B=0.389389 beta=-22.25 d=0.25298611205034655 interval=[0.240244555138228, 0.26511601141224106] n=1.5850634182271868 -> measured entire physical interval lies inside material tolerance
+   S2  A=0.429000 B=0.414114 beta=-22.25 d=0.2958585823573495 interval=[0.284303606731358, 0.3069789255120658] n=1.4500159144459293 -> measured entire physical interval lies outside material tolerance
+
+-- main+north ALL four same cols (second actual angle 21.75)
+   N1  A=0.412000 B=0.400208 beta=21.75 d=0.2641055168693783 interval=[0.2510151386278769, 0.27657702048671917] n=1.5599835400308475 -> measured entire physical interval lies inside material tolerance
+   N2  A=0.412000 B=0.400597 beta=21.75 d=0.2597731349630997 interval=[0.2464462022901702, 0.2724489542535746] n=1.5859993018841376 -> measured entire physical interval lies inside material tolerance
+
+-- main+north ALL four same cols FAILED: TypeError: unsupported format string passed to NoneType.__format__
+
+-- main+south ALL four same cols (second actual angle -22.25)
+
+-- main+south ALL four same cols FAILED: TypeError: unsupported format string passed to NoneType.__format__
+
+-- main+return N1:[11,11],N2:[27,27] (second actual angle 18.5)
+   N1  A=0.412000 B=0.403670 beta=18.5 d=0.2597789660023234 interval=[0.2413492845627483, 0.2769850992301255] n=1.5859646586778877 -> measured entire physical interval lies inside material tolerance
+   N2  A=0.412000 B=0.403670 beta=18.5 d=0.25977218994854706 interval=[0.24134199254490546, 0.2769787428229522] n=1.5860050715256881 -> measured entire physical interval lies inside material tolerance
+
+saved /workspace/c06work/out/optical_paths.json /workspace/c06work/out/material_angle_recomputations.json

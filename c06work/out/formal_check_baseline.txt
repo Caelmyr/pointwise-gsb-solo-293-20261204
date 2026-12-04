@@ -1,0 +1,500 @@
+{
+  "python": "3.11.2 (main, Oct  7 2026, 12:35:07) [GCC 12.2.0]",
+  "ordinary_operations": [
+    {
+      "ordinary_path": "section",
+      "original_name": "layered",
+      "ordinary_output_field": "originally_admitted_Aline_sources",
+      "native_verified_output_value_or_count": 72,
+      "original_sha256": "88a1e8187b57c49d2fb1f962070507c90018bf5ac8864a95390c62a1cb2774b1"
+    },
+    {
+      "ordinary_path": "aline",
+      "original_name": "layered",
+      "ordinary_output_field": "sampled_native_delay_profile",
+      "native_verified_output_value_or_count": 1025,
+      "original_sha256": "88a1e8187b57c49d2fb1f962070507c90018bf5ac8864a95390c62a1cb2774b1"
+    },
+    {
+      "ordinary_path": "native-word",
+      "original_name": "layered",
+      "ordinary_output_field": "native_unsigned_real_camera_code",
+      "native_verified_output_value_or_count": 25441,
+      "original_sha256": "88a1e8187b57c49d2fb1f962070507c90018bf5ac8864a95390c62a1cb2774b1"
+    },
+    {
+      "ordinary_path": "detector-support",
+      "original_name": "layered",
+      "ordinary_output_field": "native_camera_support_original_bins",
+      "native_verified_output_value_or_count": 73728,
+      "original_sha256": "88a1e8187b57c49d2fb1f962070507c90018bf5ac8864a95390c62a1cb2774b1"
+    },
+    {
+      "ordinary_path": "detector-sampling",
+      "original_name": "layered",
+      "ordinary_output_field": "maximum_guarded_full_camera_optical_depth_mm",
+      "native_verified_output_value_or_count": 0.6235578433653052,
+      "original_sha256": "88a1e8187b57c49d2fb1f962070507c90018bf5ac8864a95390c62a1cb2774b1"
+    },
+    {
+      "ordinary_path": "reflectors",
+      "original_name": "layered",
+      "ordinary_output_field": "measured_native_camera_layer_delay_sites",
+      "native_verified_output_value_or_count": 4,
+      "original_sha256": "88a1e8187b57c49d2fb1f962070507c90018bf5ac8864a95390c62a1cb2774b1"
+    },
+    {
+      "ordinary_path": "ridge",
+      "original_name": "layered",
+      "ordinary_output_field": "original_reflectance_interfaces",
+      "native_verified_output_value_or_count": 2,
+      "original_sha256": "88a1e8187b57c49d2fb1f962070507c90018bf5ac8864a95390c62a1cb2774b1"
+    },
+    {
+      "ordinary_path": "spacing",
+      "original_name": "layered",
+      "ordinary_output_field": "actual_optical_interface_pair_measured_count",
+      "native_verified_output_value_or_count": 70,
+      "original_sha256": "88a1e8187b57c49d2fb1f962070507c90018bf5ac8864a95390c62a1cb2774b1"
+    },
+    {
+      "ordinary_path": "region-statistics",
+      "original_name": "layered",
+      "ordinary_output_field": "physically_observed_pixels_in_selected_optical_region",
+      "native_verified_output_value_or_count": 54288,
+      "original_sha256": "88a1e8187b57c49d2fb1f962070507c90018bf5ac8864a95390c62a1cb2774b1"
+    },
+    {
+      "ordinary_path": "region-histogram",
+      "original_name": "layered",
+      "ordinary_output_field": "actual_native_optical_depth_histogram",
+      "native_verified_output_value_or_count": 24,
+      "original_sha256": "88a1e8187b57c49d2fb1f962070507c90018bf5ac8864a95390c62a1cb2774b1"
+    },
+    {
+      "ordinary_path": "receiver",
+      "original_name": "layered",
+      "ordinary_output_field": "actual_receiver_angle_mark_count",
+      "native_verified_output_value_or_count": 273,
+      "original_sha256": "88a1e8187b57c49d2fb1f962070507c90018bf5ac8864a95390c62a1cb2774b1"
+    },
+    {
+      "ordinary_path": "stage-gate",
+      "original_name": "layered",
+      "ordinary_output_field": "original_detector_stable_state_ms",
+      "native_verified_output_value_or_count": 13.0,
+      "original_sha256": "88a1e8187b57c49d2fb1f962070507c90018bf5ac8864a95390c62a1cb2774b1"
+    },
+    {
+      "ordinary_path": "material-angle",
+      "original_name": "layered",
+      "ordinary_output_field": "ordinary_reported_matched_angle_material_depths",
+      "native_verified_output_value_or_count": 4,
+      "original_sha256": "88a1e8187b57c49d2fb1f962070507c90018bf5ac8864a95390c62a1cb2774b1"
+    },
+    {
+      "ordinary_path": "dispersion-correction",
+      "original_name": "dispersion",
+      "ordinary_output_field": "physical_independent_paired_held_reflectors",
+      "native_verified_output_value_or_count": 4,
+      "original_sha256": "0d6c1428499db264d7cc36fa63991ad403134d4498d08bbf907bfcbe84df2c83"
+    },
+    {
+      "ordinary_path": "delay-repeat",
+      "original_name": "axial",
+      "ordinary_output_field": "maximum_original_axial_calibration_error_mm",
+      "native_verified_output_value_or_count": 0.0005604195891134034,
+      "original_sha256": "54746f33a8698178bd65f940ea7046a6e23e78e4158f1cd9c41a2891c7d32390"
+    },
+    {
+      "ordinary_path": "dark",
+      "original_name": "instrument",
+      "ordinary_output_field": "native_independent_dark_originals",
+      "native_verified_output_value_or_count": 2,
+      "original_sha256": "e43de94269e22fd23b35b2dbc86e981b628d5f4ce30f73be05196e1af92abfe3"
+    },
+    {
+      "ordinary_path": "gain",
+      "original_name": "instrument",
+      "ordinary_output_field": "held_camera_gain_original_comparison",
+      "native_verified_output_value_or_count": 1,
+      "original_sha256": "e43de94269e22fd23b35b2dbc86e981b628d5f4ce30f73be05196e1af92abfe3"
+    },
+    {
+      "ordinary_path": "wavenumber-fit",
+      "original_name": "instrument",
+      "ordinary_output_field": "independent_wavelength_calibration_camera_observations",
+      "native_verified_output_value_or_count": 3,
+      "original_sha256": "e43de94269e22fd23b35b2dbc86e981b628d5f4ce30f73be05196e1af92abfe3"
+    },
+    {
+      "ordinary_path": "axial-resolution",
+      "original_name": "instrument",
+      "ordinary_output_field": "qualified_independent_point_count",
+      "native_verified_output_value_or_count": 7,
+      "original_sha256": "e43de94269e22fd23b35b2dbc86e981b628d5f4ce30f73be05196e1af92abfe3"
+    },
+    {
+      "ordinary_path": "sensitivity",
+      "original_name": "instrument",
+      "ordinary_output_field": "native_detector_depth_response_verified",
+      "native_verified_output_value_or_count": 7,
+      "original_sha256": "e43de94269e22fd23b35b2dbc86e981b628d5f4ce30f73be05196e1af92abfe3"
+    },
+    {
+      "ordinary_path": "signed-mirror",
+      "original_name": "instrument",
+      "ordinary_output_field": "native_quadrature_held_image_sign_rejection",
+      "native_verified_output_value_or_count": 2,
+      "original_sha256": "e43de94269e22fd23b35b2dbc86e981b628d5f4ce30f73be05196e1af92abfe3"
+    },
+    {
+      "ordinary_path": "dispersion-hold",
+      "original_name": "instrument",
+      "ordinary_output_field": "independent_phase_transfer_held_comparisons",
+      "native_verified_output_value_or_count": 2,
+      "original_sha256": "e43de94269e22fd23b35b2dbc86e981b628d5f4ce30f73be05196e1af92abfe3"
+    },
+    {
+      "ordinary_path": "phase-clock",
+      "original_name": "instrument",
+      "ordinary_output_field": "original_real_quadrature_capture_skew_microseconds",
+      "native_verified_output_value_or_count": 4.199999999999999,
+      "original_sha256": "e43de94269e22fd23b35b2dbc86e981b628d5f4ce30f73be05196e1af92abfe3"
+    },
+    {
+      "ordinary_path": "step-calibration",
+      "original_name": "instrument",
+      "ordinary_output_field": "independently_observed_native_optical_scale_held_points",
+      "native_verified_output_value_or_count": 2,
+      "original_sha256": "e43de94269e22fd23b35b2dbc86e981b628d5f4ce30f73be05196e1af92abfe3"
+    },
+    {
+      "ordinary_path": "stage-encoder",
+      "original_name": "instrument",
+      "ordinary_output_field": "original_independent_encoder_camera_sha256",
+      "native_verified_output_value_or_count": 64,
+      "original_sha256": "e43de94269e22fd23b35b2dbc86e981b628d5f4ce30f73be05196e1af92abfe3"
+    },
+    {
+      "ordinary_path": "motion-hold",
+      "original_name": "instrument",
+      "ordinary_output_field": "original_timed_holdout_axial_witnesses",
+      "native_verified_output_value_or_count": 2,
+      "original_sha256": "e43de94269e22fd23b35b2dbc86e981b628d5f4ce30f73be05196e1af92abfe3"
+    },
+    {
+      "ordinary_path": "attenuation",
+      "original_name": "instrument",
+      "ordinary_output_field": "native_laminate_attenuation_depth_models",
+      "native_verified_output_value_or_count": 1,
+      "original_sha256": "e43de94269e22fd23b35b2dbc86e981b628d5f4ce30f73be05196e1af92abfe3"
+    },
+    {
+      "ordinary_path": "polarization",
+      "original_name": "instrument",
+      "ordinary_output_field": "native_depth_resolved_coherent_polarization_sites",
+      "native_verified_output_value_or_count": 8,
+      "original_sha256": "e43de94269e22fd23b35b2dbc86e981b628d5f4ce30f73be05196e1af92abfe3"
+    },
+    {
+      "ordinary_path": "focus-hold",
+      "original_name": "instrument",
+      "ordinary_output_field": "separately_held_original_focal_responses",
+      "native_verified_output_value_or_count": 2,
+      "original_sha256": "e43de94269e22fd23b35b2dbc86e981b628d5f4ce30f73be05196e1af92abfe3"
+    },
+    {
+      "ordinary_path": "photon-calibration",
+      "original_name": "instrument",
+      "ordinary_output_field": "independently_held_detector_photon_transfer_observations",
+      "native_verified_output_value_or_count": 1,
+      "original_sha256": "e43de94269e22fd23b35b2dbc86e981b628d5f4ce30f73be05196e1af92abfe3"
+    },
+    {
+      "ordinary_path": "ruler-calibration",
+      "original_name": "instrument",
+      "ordinary_output_field": "independently_confirmed_actual_front_plane_ruler_reads",
+      "native_verified_output_value_or_count": 2,
+      "original_sha256": "e43de94269e22fd23b35b2dbc86e981b628d5f4ce30f73be05196e1af92abfe3"
+    },
+    {
+      "ordinary_path": "ghost-stability",
+      "original_name": "instrument",
+      "ordinary_output_field": "actual_sampled_ghost_repeatability_with_optically_blocked_path",
+      "native_verified_output_value_or_count": 3,
+      "original_sha256": "e43de94269e22fd23b35b2dbc86e981b628d5f4ce30f73be05196e1af92abfe3"
+    },
+    {
+      "ordinary_path": "analyzer-held",
+      "original_name": "instrument",
+      "ordinary_output_field": "optical_original_held_analyzer_output_tests",
+      "native_verified_output_value_or_count": 2,
+      "original_sha256": "e43de94269e22fd23b35b2dbc86e981b628d5f4ce30f73be05196e1af92abfe3"
+    },
+    {
+      "ordinary_path": "volume-en-face",
+      "original_name": "volume",
+      "ordinary_output_field": "measured_volume_projection_sample_count",
+      "native_verified_output_value_or_count": 183,
+      "original_sha256": "a7d7d5f79ffbc392a747ae159bca8c200c68b0b29b803d2dff36bda76dc7f633"
+    },
+    {
+      "ordinary_path": "volume-plane",
+      "original_name": "volume",
+      "ordinary_output_field": "native_volume_interface_observations",
+      "native_verified_output_value_or_count": 2,
+      "original_sha256": "a7d7d5f79ffbc392a747ae159bca8c200c68b0b29b803d2dff36bda76dc7f633"
+    },
+    {
+      "ordinary_path": "volume-zones",
+      "original_name": "volume",
+      "ordinary_output_field": "native_en_face_original_zone_qualification_observations",
+      "native_verified_output_value_or_count": 3,
+      "original_sha256": "a7d7d5f79ffbc392a747ae159bca8c200c68b0b29b803d2dff36bda76dc7f633"
+    },
+    {
+      "ordinary_path": "repeat-compound",
+      "original_name": "volume",
+      "ordinary_output_field": "independently_sampled_qualified_repeat_pixels",
+      "native_verified_output_value_or_count": 19824,
+      "original_sha256": "a7d7d5f79ffbc392a747ae159bca8c200c68b0b29b803d2dff36bda76dc7f633"
+    },
+    {
+      "ordinary_path": "repeat-disagreement",
+      "original_name": "volume",
+      "ordinary_output_field": "observed_native_repeat_frame_disagreement",
+      "native_verified_output_value_or_count": 5,
+      "original_sha256": "a7d7d5f79ffbc392a747ae159bca8c200c68b0b29b803d2dff36bda76dc7f633"
+    },
+    {
+      "ordinary_path": "lateral-edge",
+      "original_name": "lateral",
+      "ordinary_output_field": "actual_native_fitted_optical_edge_scan_observations",
+      "native_verified_output_value_or_count": 1,
+      "original_sha256": "d1014137addfd2fc95a9cfc0adc895808bc4ee06f1f31897e656c7c7e970a3de"
+    },
+    {
+      "ordinary_path": "objective-compare",
+      "original_name": "lateral",
+      "ordinary_output_field": "native_objective_lateral_comparison_on_original_targets",
+      "native_verified_output_value_or_count": 1,
+      "original_sha256": "d1014137addfd2fc95a9cfc0adc895808bc4ee06f1f31897e656c7c7e970a3de"
+    }
+  ],
+  "actually_verified_ordinary_count": 40,
+  "retained_saved_reading_id": "cf-aa74bafd086a41d83ed5e531",
+  "retained_saved_original_sha256": "88a1e8187b57c49d2fb1f962070507c90018bf5ac8864a95390c62a1cb2774b1",
+  "native_input_validated_before_storage": true,
+  "native_original_in_ledger_exact_integrity_audit": {
+    "associated_native_witness_originals_reopened": [],
+    "original_measurement_role": "camera",
+    "verified_native_optical_original_members": [
+      {
+        "exact_original_member_sha256": "95e37d8935860da076f3a0cd79ff1abea2f08694673ec7961607883b8db95b9c",
+        "original_byte_size": 136447,
+        "original_member": "spectrometer/native-scan-real.png"
+      },
+      {
+        "exact_original_member_sha256": "ba87fb8070ad07b26c1e90e65c5375c47a021e0feeb7020f4e7a8a1f2fb15c0e",
+        "original_byte_size": 382,
+        "original_member": "spectrometer/detector-independent-coverage.png"
+      },
+      {
+        "exact_original_member_sha256": "f3c12a11f0ec61dce6ee82d561e18a728a35e6a7a0b32ef72c58ddac48501a49",
+        "original_byte_size": 39804,
+        "original_member": "calibration/original-wavenumber-sampling.json"
+      },
+      {
+        "exact_original_member_sha256": "4776baa60130c378f90a0c9287546dbf33250cfcb746f63745e8f6c666527884",
+        "original_byte_size": 17489,
+        "original_member": "calibration/physical-receiver-aperture-photo.png"
+      },
+      {
+        "exact_original_member_sha256": "e4fb024d071434e28f6fa941f016fa7b6c3d1d2401b05ddaa48cf832ebd78c10",
+        "original_byte_size": 132,
+        "original_member": "calibration/actually_observed_top_plane_fiducial.png"
+      },
+      {
+        "exact_original_member_sha256": "218bb230c7aea6eea487225ac8b90c9c2c6636696957c5fd3a8816858ec597e2",
+        "original_byte_size": 158,
+        "original_member": "calibration/independent-physical-camera-stage-gate.png"
+      },
+      {
+        "exact_original_member_sha256": "cdeabb71ccc8bbfc5be98c44b46451591dd21c373d5bf52327ab297291fd84f5",
+        "original_byte_size": 455,
+        "original_member": "calibration/recorded-angle-actuator-contact-state.json"
+      }
+    ],
+    "verified_original_archive_sha256": "88a1e8187b57c49d2fb1f962070507c90018bf5ac8864a95390c62a1cb2774b1",
+    "verified_retained_native_optical_readings": [
+      {
+        "exact_native_optical_reading_sha256": "aa74bafd086a41d83ed5e531f30eca4c1aec1ee194def9e0415abb2a74618d19",
+        "reading_id": "cf-aa74bafd086a41d83ed5e531",
+        "recorded_comparison_evidence": null
+      }
+    ]
+  },
+  "rendered_figure_bytes": 89668,
+  "exported_CSV_bytes": 10271381,
+  "independent_portable_original_and_reading_exact_reopen": {
+    "archived_original_primary_camera": "cc-88a1e8187b57c49d2fb1f962",
+    "exact_exchange_sha256": "81190440cf1fc71640abe322f83f6e3f9e9dc8e6a94d36af94238b3779fe0bdf",
+    "exact_reopened_optical_reading_count": 1,
+    "exact_reopened_original_package_count": 1,
+    "new_native_original_packages": 1,
+    "restored_optical_readings": 1,
+    "retained_witness_association_count": 0,
+    "same_archive_members_sha256_verified": true
+  },
+  "saved_reading_exact_field_replay": {
+    "actual_normal_operation_replayed": "section",
+    "actual_saved_optical_reading_replay_mismatch_count": 0,
+    "camera_native_original_reopened_sha256": "88a1e8187b57c49d2fb1f962070507c90018bf5ac8864a95390c62a1cb2774b1",
+    "checked_archived_optical_receipt_sha256": "aa74bafd086a41d83ed5e531f30eca4c1aec1ee194def9e0415abb2a74618d19",
+    "exact_conserved_evidence_and_result_fields": true,
+    "first_native_reading_replay_mismatch_fields": [],
+    "independently_recomputed_number_of_sensor_values": 72638,
+    "native_replayed_largest_precise_numeric_difference": 0.0,
+    "numeric_saved_field_absolute_tolerance": 1e-08,
+    "total_actual_optical_fields_recomputed": 146210
+  },
+  "held_dispersion_real_original": {
+    "actual_optical_phase_correction_file_sha256": "219582a8ab956b20a19ecb00a6b1b46756af2911e0ef55764127bfe1d9d3918d",
+    "physical_independent_paired_held_reflectors": [
+      {
+        "actual_held_original_Aline": 0,
+        "held_depth_originally_available": true,
+        "independent_depth_reference_mm": 0.401,
+        "ordinary_independent_phase_corrected_spectral_axial_point": {
+          "actual_center_mm": 0.4010206129342679,
+          "actual_half_amplitude_crossings_mm": [
+            0.39968975140792945,
+            0.40232526250380174
+          ],
+          "coherent_signal_to_noise_ratio": 290.76563249211654,
+          "estimated_point_amplitude": 0.08557822711143549,
+          "independent_nominal_point_error_mm": 2.0612934267860705e-05,
+          "measured_noise_amplitude": 0.000294320296308594,
+          "measured_optical_amplitude_FWHM_mm": 0.0026355110958722894,
+          "point_validation": "observed",
+          "sample_interval_mm": 0.00016246851772327986
+        },
+        "ordinary_uncompensated_spectral_axial_point": {
+          "actual_center_mm": 0.40063937986662834,
+          "actual_half_amplitude_crossings_mm": [
+            0.3987160211222805,
+            0.40356915339001004
+          ],
+          "coherent_signal_to_noise_ratio": 226.5461597360147,
+          "estimated_point_amplitude": 0.06842331576814574,
+          "independent_nominal_point_error_mm": -0.00036062013337168075,
+          "measured_noise_amplitude": 0.000302028142290634,
+          "measured_optical_amplitude_FWHM_mm": 0.004853132267729543,
+          "point_validation": "observed",
+          "sample_interval_mm": 0.00016246851772327986
+        }
+      },
+      {
+        "actual_held_original_Aline": 0,
+        "held_depth_originally_available": true,
+        "independent_depth_reference_mm": 0.4061,
+        "ordinary_independent_phase_corrected_spectral_axial_point": {
+          "actual_center_mm": 0.40612554870455425,
+          "actual_half_amplitude_crossings_mm": [
+            0.4048487437827997,
+            0.407466857271471
+          ],
+          "coherent_signal_to_noise_ratio": 197.75384124011455,
+          "estimated_point_amplitude": 0.05831294737799754,
+          "independent_nominal_point_error_mm": 2.5548704554234636e-05,
+          "measured_noise_amplitude": 0.00029487643330878925,
+          "measured_optical_amplitude_FWHM_mm": 0.0026181134886712476,
+          "point_validation": "observed",
+          "sample_interval_mm": 0.00016246851772327986
+        },
+        "ordinary_uncompensated_spectral_axial_point": {
+          "actual_center_mm": 0.40616192340743335,
+          "actual_half_amplitude_crossings_mm": [
+            0.40452269490686216,
+            0.40808895936058226
+          ],
+          "coherent_signal_to_noise_ratio": 156.19668943055257,
+          "estimated_point_amplitude": 0.04718148805937207,
+          "independent_nominal_point_error_mm": 6.192340743332858e-05,
+          "measured_noise_amplitude": 0.00030206458428396897,
+          "measured_optical_amplitude_FWHM_mm": 0.0035662644537201027,
+          "point_validation": "observed",
+          "sample_interval_mm": 0.00016246851772327986
+        }
+      },
+      {
+        "actual_held_original_Aline": 0,
+        "held_depth_originally_available": true,
+        "independent_depth_reference_mm": 0.422,
+        "ordinary_independent_phase_corrected_spectral_axial_point": {
+          "actual_center_mm": 0.42196247448200064,
+          "actual_half_amplitude_crossings_mm": [
+            0.420656056996264,
+            0.42325644835195014
+          ],
+          "coherent_signal_to_noise_ratio": 124.44955508377852,
+          "estimated_point_amplitude": 0.03579922457746988,
+          "independent_nominal_point_error_mm": -3.7525517999348335e-05,
+          "measured_noise_amplitude": 0.0002876605268164286,
+          "measured_optical_amplitude_FWHM_mm": 0.002600391355686127,
+          "point_validation": "observed",
+          "sample_interval_mm": 0.00016246851772327986
+        },
+        "ordinary_uncompensated_spectral_axial_point": {
+          "actual_center_mm": 0.4217927070441144,
+          "actual_half_amplitude_crossings_mm": [
+            0.4196105710940674,
+            0.4238997902307215
+          ],
+          "coherent_signal_to_noise_ratio": 94.32348398171295,
+          "estimated_point_amplitude": 0.028061180687473812,
+          "independent_nominal_point_error_mm": -0.00020729295588556296,
+          "measured_noise_amplitude": 0.0002974994084496942,
+          "measured_optical_amplitude_FWHM_mm": 0.004289219136654088,
+          "point_validation": "observed",
+          "sample_interval_mm": 0.00016246851772327986
+        }
+      },
+      {
+        "actual_held_original_Aline": 0,
+        "held_depth_originally_available": true,
+        "independent_depth_reference_mm": 0.432,
+        "ordinary_independent_phase_corrected_spectral_axial_point": {
+          "actual_center_mm": 0.43196984805404004,
+          "actual_half_amplitude_crossings_mm": [
+            0.4307451812240231,
+            0.4331952859997527
+          ],
+          "coherent_signal_to_noise_ratio": 62.15011033675225,
+          "estimated_point_amplitude": 0.017989124577167153,
+          "independent_nominal_point_error_mm": -3.0151945959955295e-05,
+          "measured_noise_amplitude": 0.00028944638198863095,
+          "measured_optical_amplitude_FWHM_mm": 0.0024501047757296,
+          "point_validation": "observed",
+          "sample_interval_mm": 0.00016246851772327986
+        },
+        "ordinary_uncompensated_spectral_axial_point": {
+          "actual_center_mm": 0.4316508276550115,
+          "actual_half_amplitude_crossings_mm": [
+            0.4294010843619733,
+            0.43349517316727965
+          ],
+          "coherent_signal_to_noise_ratio": 47.71274124231907,
+          "estimated_point_amplitude": 0.014051195643720272,
+          "independent_nominal_point_error_mm": -0.0003491723449884909,
+          "measured_noise_amplitude": 0.0002944956688268728,
+          "measured_optical_amplitude_FWHM_mm": 0.004094088805306373,
+          "point_validation": "observed",
+          "sample_interval_mm": 0.00016246851772327986
+        }
+      }
+    ]
+  },
+  "actual_capacity_same_original_replay": null
+}

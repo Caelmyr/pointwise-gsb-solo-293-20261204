@@ -1,0 +1,27 @@
+clock: stable_contact=13.0 ms, settling=96.0 ms, exposure+trigger=9.5 ms -> timing_ok=True
+A N1 col11 = 0.412000 mm (qualified=True)
+A N2 col27 = 0.412000 mm (qualified=True)
+A S1 col46 = 0.400999 mm (qualified=True)
+A S2 col61 = 0.429000 mm (qualified=True)
+
+=== command enumeration per pair ===
+
+-- north_assembly ['N1', 'N2']: robust+resolution feasible commands: [0.0, 21.0, 21.25, 21.5, 21.75, 22.0]
+   c= +0.00 minPupil=0.7735 N1:Wmax=0.0000 N2:Wmax=0.0000
+   c=+21.00 minPupil=0.7791 N1:Wmax=0.0309 N2:Wmax=0.0309
+   c=+21.25 minPupil=0.7765 N1:Wmax=0.0302 N2:Wmax=0.0302
+   c=+21.50 minPupil=0.7744 N1:Wmax=0.0295 N2:Wmax=0.0295
+   c=+21.75 minPupil=0.7726 N1:Wmax=0.0288 N2:Wmax=0.0288
+   c=+22.00 minPupil=0.7713 N1:Wmax=0.0282 N2:Wmax=0.0282
+   RECOMMENDED for north_assembly: +0.00 (score pupMargin=0.1435, Wmax={'N1': 0.0, 'N2': 0.0})
+
+-- south_sorting ['S1', 'S2']: robust+resolution feasible commands: [-22.5, -22.25, -22.0, -21.75, -21.5, 0.0]
+   c=-22.50 minPupil=0.7691 S1:Wmax=0.0270 S2:Wmax=0.0270
+   c=-22.25 minPupil=0.7698 S1:Wmax=0.0276 S2:Wmax=0.0276
+   c=-22.00 minPupil=0.7710 S1:Wmax=0.0282 S2:Wmax=0.0282
+   c=-21.75 minPupil=0.7725 S1:Wmax=0.0288 S2:Wmax=0.0288
+   c=-21.50 minPupil=0.7746 S1:Wmax=0.0295 S2:Wmax=0.0295
+   c= +0.00 minPupil=0.8372 S1:Wmax=0.0000 S2:Wmax=0.0000
+   RECOMMENDED for south_sorting: +0.00 (score pupMargin=0.2072, Wmax={'S1': 0.0, 'S2': 0.0})
+
+saved /workspace/c06work/out/part1_command_planning.json

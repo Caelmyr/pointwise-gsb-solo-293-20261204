@@ -1,0 +1,165 @@
+{
+ "ledger_dir": "/workspace/c06work/ledger",
+ "main_original_id": "cc-88a1e8187b57c49d2fb1f962",
+ "original_ids": {
+  "main_zero": "cc-88a1e8187b57c49d2fb1f962",
+  "arm_north": "cc-9f267c0340099f15833cfbc8",
+  "arm_south": "cc-d7480b6a2aa0ece56b5a4f5f",
+  "return_sample": "cc-564da8d0edf0280092a4a54a",
+  "pos20": "cc-1666d39f02bdf2891ade34af",
+  "neg20": "cc-11fe356346e36bf4a6c9fe96",
+  "low4": "cc-7efbea49f55b7abe86dbdc4b"
+ },
+ "saved_readings": [
+  {
+   "title": "C06-01 零位主袋 四站两界面原光程A（native wavenumber 原谱拟合）",
+   "reading_id": "cf-e620bb2f1816a136c8f0476c",
+   "sha256": "e620bb2f1816a136c8f0476c78e1622e5f70c90f2c495070d2e9cd9998df5590",
+   "operation": "reflectors",
+   "secondary": null,
+   "created_new": true
+  },
+  {
+   "title": "C06-02 零位 Receiver aperture 273角行x72 A-line 线性瞳亮（阈值0.63）",
+   "reading_id": "cf-4cb038a3d5bd47077f5933ef",
+   "sha256": "4cb038a3d5bd47077f5933ef8836e455c0d2b73256f4b80fddb7ec62e179c85f",
+   "operation": "receiver",
+   "secondary": null,
+   "created_new": true
+  },
+  {
+   "title": "C06-03 原钟门图 稳定接触13ms 容纳 曝光+触发9.5ms",
+   "reading_id": "cf-c730e26acb99d488c8717a87",
+   "sha256": "c730e26acb99d488c8717a87f94d436f763fe67ccf008bbc65c2e66e594aa01e",
+   "operation": "stage-gate",
+   "secondary": null,
+   "created_new": true
+  },
+  {
+   "title": "C06-04 北N1(11)/N2(27) Normal+tilted 试照复算 实角+21.75（本次采用命令同角）",
+   "reading_id": "cf-91deaa27f4e4299019869291",
+   "sha256": "91deaa27f4e4299019869291243960fd512747e8ed06aefa8b6dda6718714d35",
+   "operation": "material-angle",
+   "secondary": "cc-9f267c0340099f15833cfbc8",
+   "created_new": true
+  },
+  {
+   "title": "C06-05 南S1(46)/S2(61) Normal+tilted 试照复算 实角-22.25（备选命令；S2全区间超厚）",
+   "reading_id": "cf-753b2aa2588c0b866d5d5689",
+   "sha256": "753b2aa2588c0b866d5d56891335c77dfe44d0bf45d953ec9e54d361373dec1a",
+   "operation": "material-angle",
+   "secondary": "cc-d7480b6a2aa0ece56b5a4f5f",
+   "created_new": true
+  },
+  {
+   "title": "C06-06 旧返件 实角18.5 表面同列N1=11对照（表面同列不得沿用为内部同层）",
+   "reading_id": "cf-3e0eb3d70f4a44079adf7db3",
+   "sha256": "3e0eb3d70f4a44079adf7db3f9eae15c9a188f87e4df2f4a6ef6f90d5624cd56",
+   "operation": "material-angle",
+   "secondary": "cc-564da8d0edf0280092a4a54a",
+   "created_new": true
+  },
+  {
+   "title": "C06-07 旧+20度角照 核旧光学路径与真波数（N1/N2）",
+   "reading_id": "cf-9dfeda4b172b925146284b07",
+   "sha256": "9dfeda4b172b925146284b07adfa23608c9277bd4dc641ac7e9b5acc25e934fc",
+   "operation": "material-angle",
+   "secondary": "cc-1666d39f02bdf2891ade34af",
+   "created_new": true
+  },
+  {
+   "title": "C06-08 旧-20度角照 核旧光学路径与真波数（S1/S2）",
+   "reading_id": "cf-707c9136aaca54accb0bf2f0",
+   "sha256": "707c9136aaca54accb0bf2f083de60d3cf420a29a9cc5330106b63bc93d7a74b",
+   "operation": "material-angle",
+   "secondary": "cc-11fe356346e36bf4a6c9fe96",
+   "created_new": true
+  },
+  {
+   "title": "C06-09 近零+4度转照 浅角厚度分辨不足对照",
+   "reading_id": "cf-97ead71bac40b637138e31ad",
+   "sha256": "97ead71bac40b637138e31ad596a72a2414a923192b105107b483724d3441c1d",
+   "operation": "material-angle",
+   "secondary": "cc-7efbea49f55b7abe86dbdc4b",
+   "created_new": true
+  }
+ ],
+ "replay": [
+  {
+   "reading_id": "cf-e620bb2f1816a136c8f0476c",
+   "title": "C06-01 零位主袋 四站两界面原光程A（native wavenumber 原谱拟合）",
+   "fields_recomputed": 57,
+   "largest_numeric_difference": 0.0,
+   "exact_conserved": true,
+   "mismatch_count": 0
+  },
+  {
+   "reading_id": "cf-4cb038a3d5bd47077f5933ef",
+   "title": "C06-02 零位 Receiver aperture 273角行x72 A-line 线性瞳亮（阈值0.63）",
+   "fields_recomputed": 42488,
+   "largest_numeric_difference": 0.0,
+   "exact_conserved": true,
+   "mismatch_count": 0
+  },
+  {
+   "reading_id": "cf-c730e26acb99d488c8717a87",
+   "title": "C06-03 原钟门图 稳定接触13ms 容纳 曝光+触发9.5ms",
+   "fields_recomputed": 29,
+   "largest_numeric_difference": 0.0,
+   "exact_conserved": true,
+   "mismatch_count": 0
+  },
+  {
+   "reading_id": "cf-91deaa27f4e4299019869291",
+   "title": "C06-04 北N1(11)/N2(27) Normal+tilted 试照复算 实角+21.75（本次采用命令同角）",
+   "fields_recomputed": 60,
+   "largest_numeric_difference": 0.0,
+   "exact_conserved": true,
+   "mismatch_count": 0
+  },
+  {
+   "reading_id": "cf-753b2aa2588c0b866d5d5689",
+   "title": "C06-05 南S1(46)/S2(61) Normal+tilted 试照复算 实角-22.25（备选命令；S2全区间超厚）",
+   "fields_recomputed": 60,
+   "largest_numeric_difference": 0.0,
+   "exact_conserved": true,
+   "mismatch_count": 0
+  },
+  {
+   "reading_id": "cf-3e0eb3d70f4a44079adf7db3",
+   "title": "C06-06 旧返件 实角18.5 表面同列N1=11对照（表面同列不得沿用为内部同层）",
+   "fields_recomputed": 60,
+   "largest_numeric_difference": 0.0,
+   "exact_conserved": true,
+   "mismatch_count": 0
+  },
+  {
+   "reading_id": "cf-9dfeda4b172b925146284b07",
+   "title": "C06-07 旧+20度角照 核旧光学路径与真波数（N1/N2）",
+   "fields_recomputed": 77,
+   "largest_numeric_difference": 0.0,
+   "exact_conserved": true,
+   "mismatch_count": 0
+  },
+  {
+   "reading_id": "cf-707c9136aaca54accb0bf2f0",
+   "title": "C06-08 旧-20度角照 核旧光学路径与真波数（S1/S2）",
+   "fields_recomputed": 77,
+   "largest_numeric_difference": 0.0,
+   "exact_conserved": true,
+   "mismatch_count": 0
+  },
+  {
+   "reading_id": "cf-97ead71bac40b637138e31ad",
+   "title": "C06-09 近零+4度转照 浅角厚度分辨不足对照",
+   "fields_recomputed": 85,
+   "largest_numeric_difference": 0.0,
+   "exact_conserved": true,
+   "mismatch_count": 0
+  }
+ ],
+ "audit_reading_count": 9,
+ "portable_package": "/workspace/C06-handoff/C06-CoherenceCross-case.zip",
+ "portable_package_sha256": "d82bec8008a013fb12abfc4e163b85c7b6b13201e5c24e56751de306748e8d76",
+ "restore_roundtrip_ok": true
+}

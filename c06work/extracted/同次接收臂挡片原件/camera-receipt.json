@@ -1,0 +1,14 @@
+{
+  "format": "cc-physical-arm-mask-v1",
+  "synthetic": true,
+  "same_native_straight_archive_sha256": "88a1e8187b57c49d2fb1f962070507c90018bf5ac8864a95390c62a1cb2774b1",
+  "new_independent_receiver_plate_id": "C06-UO-retainer-5",
+  "native_actuator_angle_step_deg": 0.25,
+  "max_actual_angle_movement_from_set_degrees": 0.18,
+  "true_detector_integration_ms_including_trigger": 9.5,
+  "required_minimum_measured_linear_aperture": 0.63,
+  "original_inventory": {
+    "current-pupil-pass.png": "9c46eb83c16e93fb1c1d70b0e276dff3a4d326f41a32f748d69bd21483b636c5",
+    "current-pupil-support.png": "1af8cb561d9682d4159f5790e654762e4b5da5fc9f5a52a8bde754db89c61711"
+  }
+}

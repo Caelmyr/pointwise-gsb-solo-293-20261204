@@ -1,0 +1,6 @@
+candidate_Aline,qualified,B_return_tilted_gap_mm,depth_interval_mm,interval_width_mm,inferred_n_same_ray,workbench_decision,thickness_class
+11,True,0.40367,"[0.2413492845627483, 0.2769850992301255]",0.035636,1.5859646586778877,measured entire physical interval lies inside material tolerance,pass_inside
+12,True,0.40367,"[0.24134814938716298, 0.2769841128917806]",0.035636,1.5859710882697382,measured entire physical interval lies inside material tolerance,pass_inside
+24,True,0.406884,"[0.17982992862221694, 0.2255722783572735]",0.045742,2.019734622894755,measured entire physical interval lies outside material tolerance,outside_limits
+25,True,0.406886,"[0.17979738072747628, 0.2255464040961266]",0.045749,2.020018360605426,measured entire physical interval lies outside material tolerance,outside_limits
+26,True,0.406885,"[0.17980511088182932, 0.22555254910117714]",0.045747,2.019950966466475,measured entire physical interval lies outside material tolerance,outside_limits

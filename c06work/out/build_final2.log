@@ -1,0 +1,11 @@
+handoff JSON + CSV + figures written to /workspace/C06-handoff
+adopted 21.75 north robust= True widths= {'N1': 0.028835, 'N2': 0.028835} clock_ok= True
+alternate south -22.25 robust= True widths= {'S1': 0.027586, 'S2': 0.02758}
+B6x package verdicts:
+  B61 [11] single_candidate_code_verified_pass
+  B62 [24] single_candidate_outside_return
+  B63 [11, 24] mixed_pass_and_outside_pending
+  B64 [24, 25] all_candidates_outside_return
+  B65 [11, 12] all_candidates_pass_position_undetermined
+  B66 [] contradiction_no_compatible_candidate
+missing code cells: 24  blocker missing cells: 4

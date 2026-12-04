@@ -1,0 +1,196 @@
+
+########## B61  raw candidate list=[11, 12, 24, 25, 26]
+  Gate A: normal D=4100.0 B=52800.0 calibVisible d4=True b4=True | current D=4100.0 B=52800.0 d4=True b4=True
+    ORIGINAL N1 ref col11 gateA norm rows3-8: [0.18, 0.67, 0.31, 0.81, 0.45, 0.72] sup=[True, True, True, True, True, True]
+    cand col 11: curNorm=[0.18, 0.67, 0.31, 0.81, 0.45, 0.72] curSup=[True, True, True, True, True, True]
+               vs O@11: max|d|=0.0 dualSlots=6/6 missing=0 decisive=[] -> survives
+    cand col 12: curNorm=[0.18, 0.36, 0.31, 0.55, 0.45, 0.72] curSup=[True, True, True, True, True, True]
+               vs O@11: max|d|=0.31 dualSlots=6/6 missing=0 decisive=[(4, 0.31), (6, 0.26)] -> RULED_OUT
+    cand col 24: curNorm=[0.18, 0.36, 0.31, 0.55, 0.45, 0.72] curSup=[True, True, True, True, True, True]
+               vs O@11: max|d|=0.31 dualSlots=6/6 missing=0 decisive=[(4, 0.31), (6, 0.26)] -> RULED_OUT
+    cand col 25: curNorm=[0.18, 0.36, 0.31, 0.55, 0.45, 0.72] curSup=[True, True, True, True, True, True]
+               vs O@11: max|d|=0.31 dualSlots=6/6 missing=0 decisive=[(4, 0.31), (6, 0.26)] -> RULED_OUT
+    cand col 26: curNorm=[0.18, 0.36, 0.31, 0.55, 0.45, 0.72] curSup=[True, True, True, True, True, True]
+               vs O@11: max|d|=0.31 dualSlots=6/6 missing=0 decisive=[(4, 0.31), (6, 0.26)] -> RULED_OUT
+  Gate B: normal D=2870.0 B=56400.0 calibVisible d4=True b4=True | current D=2870.0 B=56400.0 d4=True b4=True
+    ORIGINAL N1 ref col11 gateB norm rows3-8: [0.79, 0.34, 0.62, 0.22, 0.54, 0.28] sup=[True, True, True, True, True, True]
+    cand col 11: curNorm=[0.79, 0.34, 0.62, 0.22, 0.54, 0.28] curSup=[True, True, True, True, True, True]
+               vs O@11: max|d|=0.0 dualSlots=6/6 missing=0 decisive=[] -> survives
+    cand col 12: curNorm=[0.49, 0.34, 0.62, 0.22, 0.25, 0.28] curSup=[True, True, True, True, True, True]
+               vs O@11: max|d|=0.3 dualSlots=6/6 missing=0 decisive=[(3, 0.3), (7, 0.29)] -> RULED_OUT
+    cand col 24: curNorm=[0.49, 0.34, 0.62, 0.22, 0.25, 0.28] curSup=[True, True, True, True, True, True]
+               vs O@11: max|d|=0.3 dualSlots=6/6 missing=0 decisive=[(3, 0.3), (7, 0.29)] -> RULED_OUT
+    cand col 25: curNorm=[0.49, 0.34, 0.62, 0.22, 0.25, 0.28] curSup=[True, True, True, True, True, True]
+               vs O@11: max|d|=0.3 dualSlots=6/6 missing=0 decisive=[(3, 0.3), (7, 0.29)] -> RULED_OUT
+    cand col 26: curNorm=[0.49, 0.34, 0.62, 0.22, 0.25, 0.28] curSup=[True, True, True, True, True, True]
+               vs O@11: max|d|=0.3 dualSlots=6/6 missing=0 decisive=[(3, 0.3), (7, 0.29)] -> RULED_OUT
+
+########## B62  raw candidate list=[11, 12, 24, 25, 26]
+  Gate A: normal D=4100.0 B=52800.0 calibVisible d4=True b4=True | current D=4100.0 B=52800.0 d4=True b4=True
+    ORIGINAL N1 ref col11 gateA norm rows3-8: [0.18, 0.67, 0.31, 0.81, 0.45, 0.72] sup=[True, True, True, True, True, True]
+    cand col 11: curNorm=[0.18, 0.36, 0.31, 0.55, 0.45, 0.72] curSup=[True, True, True, True, True, True]
+               vs O@11: max|d|=0.31 dualSlots=6/6 missing=0 decisive=[(4, 0.31), (6, 0.26)] -> RULED_OUT
+    cand col 12: curNorm=[0.18, 0.36, 0.31, 0.55, 0.45, 0.72] curSup=[True, True, True, True, True, True]
+               vs O@11: max|d|=0.31 dualSlots=6/6 missing=0 decisive=[(4, 0.31), (6, 0.26)] -> RULED_OUT
+    cand col 24: curNorm=[0.18, 0.67, 0.31, 0.81, 0.45, 0.72] curSup=[True, True, True, True, True, True]
+               vs O@11: max|d|=0.0 dualSlots=6/6 missing=0 decisive=[] -> survives
+    cand col 25: curNorm=[0.18, 0.36, 0.31, 0.55, 0.45, 0.72] curSup=[True, True, True, True, True, True]
+               vs O@11: max|d|=0.31 dualSlots=6/6 missing=0 decisive=[(4, 0.31), (6, 0.26)] -> RULED_OUT
+    cand col 26: curNorm=[0.18, 0.36, 0.31, 0.55, 0.45, 0.72] curSup=[True, True, True, True, True, True]
+               vs O@11: max|d|=0.31 dualSlots=6/6 missing=0 decisive=[(4, 0.31), (6, 0.26)] -> RULED_OUT
+  Gate B: normal D=2870.0 B=56400.0 calibVisible d4=True b4=True | current D=2870.0 B=56400.0 d4=True b4=True
+    ORIGINAL N1 ref col11 gateB norm rows3-8: [0.79, 0.34, 0.62, 0.22, 0.54, 0.28] sup=[True, True, True, True, True, True]
+    cand col 11: curNorm=[0.49, 0.34, 0.62, 0.22, 0.25, 0.28] curSup=[True, True, True, True, True, True]
+               vs O@11: max|d|=0.3 dualSlots=6/6 missing=0 decisive=[(3, 0.3), (7, 0.29)] -> RULED_OUT
+    cand col 12: curNorm=[0.49, 0.34, 0.62, 0.22, 0.25, 0.28] curSup=[True, True, True, True, True, True]
+               vs O@11: max|d|=0.3 dualSlots=6/6 missing=0 decisive=[(3, 0.3), (7, 0.29)] -> RULED_OUT
+    cand col 24: curNorm=[0.79, 0.34, 0.62, 0.22, 0.54, 0.28] curSup=[True, True, True, True, True, True]
+               vs O@11: max|d|=0.0 dualSlots=6/6 missing=0 decisive=[] -> survives
+    cand col 25: curNorm=[0.49, 0.34, 0.62, 0.22, 0.25, 0.28] curSup=[True, True, True, True, True, True]
+               vs O@11: max|d|=0.3 dualSlots=6/6 missing=0 decisive=[(3, 0.3), (7, 0.29)] -> RULED_OUT
+    cand col 26: curNorm=[0.49, 0.34, 0.62, 0.22, 0.25, 0.28] curSup=[True, True, True, True, True, True]
+               vs O@11: max|d|=0.3 dualSlots=6/6 missing=0 decisive=[(3, 0.3), (7, 0.29)] -> RULED_OUT
+
+########## B63  raw candidate list=[11, 12, 24, 25, 26]
+  Gate A: normal D=4100.0 B=52800.0 calibVisible d4=True b4=True | current D=4100.0 B=52800.0 d4=True b4=True
+    ORIGINAL N1 ref col11 gateA norm rows3-8: [0.18, 0.67, 0.31, 0.81, 0.45, 0.72] sup=[True, True, True, True, True, True]
+    cand col 11: curNorm=[0.18, -0.084, 0.31, -0.084, 0.45, 0.72] curSup=[True, False, True, False, True, True]
+               vs O@11: max|d|=0.0 dualSlots=4/6 missing=2 decisive=[] -> survives
+    cand col 12: curNorm=[0.18, 0.36, 0.31, 0.55, 0.45, 0.72] curSup=[True, True, True, True, True, True]
+               vs O@11: max|d|=0.31 dualSlots=6/6 missing=0 decisive=[(4, 0.31), (6, 0.26)] -> RULED_OUT
+    cand col 24: curNorm=[0.18, -0.084, 0.31, -0.084, 0.45, 0.72] curSup=[True, False, True, False, True, True]
+               vs O@11: max|d|=0.0 dualSlots=4/6 missing=2 decisive=[] -> survives
+    cand col 25: curNorm=[0.18, 0.36, 0.31, 0.55, 0.45, 0.72] curSup=[True, True, True, True, True, True]
+               vs O@11: max|d|=0.31 dualSlots=6/6 missing=0 decisive=[(4, 0.31), (6, 0.26)] -> RULED_OUT
+    cand col 26: curNorm=[0.18, 0.36, 0.31, 0.55, 0.45, 0.72] curSup=[True, True, True, True, True, True]
+               vs O@11: max|d|=0.31 dualSlots=6/6 missing=0 decisive=[(4, 0.31), (6, 0.26)] -> RULED_OUT
+  Gate B: normal D=2870.0 B=56400.0 calibVisible d4=True b4=True | current D=2870.0 B=56400.0 d4=True b4=True
+    ORIGINAL N1 ref col11 gateB norm rows3-8: [0.79, 0.34, 0.62, 0.22, 0.54, 0.28] sup=[True, True, True, True, True, True]
+    cand col 11: curNorm=[-0.054, 0.34, 0.62, 0.22, -0.054, 0.28] curSup=[False, True, True, True, False, True]
+               vs O@11: max|d|=0.0 dualSlots=4/6 missing=2 decisive=[] -> survives
+    cand col 12: curNorm=[0.49, 0.34, 0.62, 0.22, 0.25, 0.28] curSup=[True, True, True, True, True, True]
+               vs O@11: max|d|=0.3 dualSlots=6/6 missing=0 decisive=[(3, 0.3), (7, 0.29)] -> RULED_OUT
+    cand col 24: curNorm=[-0.054, 0.34, 0.62, 0.22, -0.054, 0.28] curSup=[False, True, True, True, False, True]
+               vs O@11: max|d|=0.0 dualSlots=4/6 missing=2 decisive=[] -> survives
+    cand col 25: curNorm=[0.49, 0.34, 0.62, 0.22, 0.25, 0.28] curSup=[True, True, True, True, True, True]
+               vs O@11: max|d|=0.3 dualSlots=6/6 missing=0 decisive=[(3, 0.3), (7, 0.29)] -> RULED_OUT
+    cand col 26: curNorm=[0.49, 0.34, 0.62, 0.22, 0.25, 0.28] curSup=[True, True, True, True, True, True]
+               vs O@11: max|d|=0.3 dualSlots=6/6 missing=0 decisive=[(3, 0.3), (7, 0.29)] -> RULED_OUT
+
+########## B64  raw candidate list=[11, 12, 24, 25, 26]
+  Gate A: normal D=4100.0 B=52800.0 calibVisible d4=True b4=True | current D=4100.0 B=52800.0 d4=True b4=True
+    ORIGINAL N1 ref col11 gateA norm rows3-8: [0.18, 0.67, 0.31, 0.81, 0.45, 0.72] sup=[True, True, True, True, True, True]
+    cand col 11: curNorm=[0.18, 0.36, 0.31, 0.55, 0.45, 0.72] curSup=[True, True, True, True, True, True]
+               vs O@11: max|d|=0.31 dualSlots=6/6 missing=0 decisive=[(4, 0.31), (6, 0.26)] -> RULED_OUT
+    cand col 12: curNorm=[0.18, 0.36, 0.31, 0.55, 0.45, 0.72] curSup=[True, True, True, True, True, True]
+               vs O@11: max|d|=0.31 dualSlots=6/6 missing=0 decisive=[(4, 0.31), (6, 0.26)] -> RULED_OUT
+    cand col 24: curNorm=[0.18, -0.084, 0.31, -0.084, 0.45, 0.72] curSup=[True, False, True, False, True, True]
+               vs O@11: max|d|=0.0 dualSlots=4/6 missing=2 decisive=[] -> survives
+    cand col 25: curNorm=[0.18, -0.084, 0.31, -0.084, 0.45, 0.72] curSup=[True, False, True, False, True, True]
+               vs O@11: max|d|=0.0 dualSlots=4/6 missing=2 decisive=[] -> survives
+    cand col 26: curNorm=[0.18, 0.36, 0.31, 0.55, 0.45, 0.72] curSup=[True, True, True, True, True, True]
+               vs O@11: max|d|=0.31 dualSlots=6/6 missing=0 decisive=[(4, 0.31), (6, 0.26)] -> RULED_OUT
+  Gate B: normal D=2870.0 B=56400.0 calibVisible d4=True b4=True | current D=2870.0 B=56400.0 d4=True b4=True
+    ORIGINAL N1 ref col11 gateB norm rows3-8: [0.79, 0.34, 0.62, 0.22, 0.54, 0.28] sup=[True, True, True, True, True, True]
+    cand col 11: curNorm=[0.49, 0.34, 0.62, 0.22, 0.25, 0.28] curSup=[True, True, True, True, True, True]
+               vs O@11: max|d|=0.3 dualSlots=6/6 missing=0 decisive=[(3, 0.3), (7, 0.29)] -> RULED_OUT
+    cand col 12: curNorm=[0.49, 0.34, 0.62, 0.22, 0.25, 0.28] curSup=[True, True, True, True, True, True]
+               vs O@11: max|d|=0.3 dualSlots=6/6 missing=0 decisive=[(3, 0.3), (7, 0.29)] -> RULED_OUT
+    cand col 24: curNorm=[-0.054, 0.34, 0.62, 0.22, -0.054, 0.28] curSup=[False, True, True, True, False, True]
+               vs O@11: max|d|=0.0 dualSlots=4/6 missing=2 decisive=[] -> survives
+    cand col 25: curNorm=[-0.054, 0.34, 0.62, 0.22, -0.054, 0.28] curSup=[False, True, True, True, False, True]
+               vs O@11: max|d|=0.0 dualSlots=4/6 missing=2 decisive=[] -> survives
+    cand col 26: curNorm=[0.49, 0.34, 0.62, 0.22, 0.25, 0.28] curSup=[True, True, True, True, True, True]
+               vs O@11: max|d|=0.3 dualSlots=6/6 missing=0 decisive=[(3, 0.3), (7, 0.29)] -> RULED_OUT
+
+########## B65  raw candidate list=[11, 12, 24, 25, 26]
+  Gate A: normal D=4100.0 B=52800.0 calibVisible d4=True b4=True | current D=4100.0 B=52800.0 d4=True b4=True
+    ORIGINAL N1 ref col11 gateA norm rows3-8: [0.18, 0.67, 0.31, 0.81, 0.45, 0.72] sup=[True, True, True, True, True, True]
+    cand col 11: curNorm=[0.18, -0.084, 0.31, -0.084, 0.45, 0.72] curSup=[True, False, True, False, True, True]
+               vs O@11: max|d|=0.0 dualSlots=4/6 missing=2 decisive=[] -> survives
+    cand col 12: curNorm=[0.18, -0.084, 0.31, -0.084, 0.45, 0.72] curSup=[True, False, True, False, True, True]
+               vs O@11: max|d|=0.0 dualSlots=4/6 missing=2 decisive=[] -> survives
+    cand col 24: curNorm=[0.18, 0.36, 0.31, 0.55, 0.45, 0.72] curSup=[True, True, True, True, True, True]
+               vs O@11: max|d|=0.31 dualSlots=6/6 missing=0 decisive=[(4, 0.31), (6, 0.26)] -> RULED_OUT
+    cand col 25: curNorm=[0.18, 0.36, 0.31, 0.55, 0.45, 0.72] curSup=[True, True, True, True, True, True]
+               vs O@11: max|d|=0.31 dualSlots=6/6 missing=0 decisive=[(4, 0.31), (6, 0.26)] -> RULED_OUT
+    cand col 26: curNorm=[0.18, 0.36, 0.31, 0.55, 0.45, 0.72] curSup=[True, True, True, True, True, True]
+               vs O@11: max|d|=0.31 dualSlots=6/6 missing=0 decisive=[(4, 0.31), (6, 0.26)] -> RULED_OUT
+  Gate B: normal D=2870.0 B=56400.0 calibVisible d4=True b4=True | current D=2870.0 B=56400.0 d4=True b4=True
+    ORIGINAL N1 ref col11 gateB norm rows3-8: [0.79, 0.34, 0.62, 0.22, 0.54, 0.28] sup=[True, True, True, True, True, True]
+    cand col 11: curNorm=[-0.054, 0.34, 0.62, 0.22, -0.054, 0.28] curSup=[False, True, True, True, False, True]
+               vs O@11: max|d|=0.0 dualSlots=4/6 missing=2 decisive=[] -> survives
+    cand col 12: curNorm=[-0.054, 0.34, 0.62, 0.22, -0.054, 0.28] curSup=[False, True, True, True, False, True]
+               vs O@11: max|d|=0.0 dualSlots=4/6 missing=2 decisive=[] -> survives
+    cand col 24: curNorm=[0.49, 0.34, 0.62, 0.22, 0.25, 0.28] curSup=[True, True, True, True, True, True]
+               vs O@11: max|d|=0.3 dualSlots=6/6 missing=0 decisive=[(3, 0.3), (7, 0.29)] -> RULED_OUT
+    cand col 25: curNorm=[0.49, 0.34, 0.62, 0.22, 0.25, 0.28] curSup=[True, True, True, True, True, True]
+               vs O@11: max|d|=0.3 dualSlots=6/6 missing=0 decisive=[(3, 0.3), (7, 0.29)] -> RULED_OUT
+    cand col 26: curNorm=[0.49, 0.34, 0.62, 0.22, 0.25, 0.28] curSup=[True, True, True, True, True, True]
+               vs O@11: max|d|=0.3 dualSlots=6/6 missing=0 decisive=[(3, 0.3), (7, 0.29)] -> RULED_OUT
+
+########## B66  raw candidate list=[11, 12, 24, 25, 26]
+  Gate A: normal D=4100.0 B=52800.0 calibVisible d4=True b4=True | current D=4100.0 B=52800.0 d4=True b4=True
+    ORIGINAL N1 ref col11 gateA norm rows3-8: [0.18, 0.67, 0.31, 0.81, 0.45, 0.72] sup=[True, True, True, True, True, True]
+    cand col 11: curNorm=[0.18, 0.36, 0.31, 0.55, 0.45, 0.72] curSup=[True, True, True, True, True, True]
+               vs O@11: max|d|=0.31 dualSlots=6/6 missing=0 decisive=[(4, 0.31), (6, 0.26)] -> RULED_OUT
+    cand col 12: curNorm=[0.18, 0.36, 0.31, 0.55, 0.45, 0.72] curSup=[True, True, True, True, True, True]
+               vs O@11: max|d|=0.31 dualSlots=6/6 missing=0 decisive=[(4, 0.31), (6, 0.26)] -> RULED_OUT
+    cand col 24: curNorm=[0.18, 0.36, 0.31, 0.55, 0.45, 0.72] curSup=[True, True, True, True, True, True]
+               vs O@11: max|d|=0.31 dualSlots=6/6 missing=0 decisive=[(4, 0.31), (6, 0.26)] -> RULED_OUT
+    cand col 25: curNorm=[0.18, 0.36, 0.31, 0.55, 0.45, 0.72] curSup=[True, True, True, True, True, True]
+               vs O@11: max|d|=0.31 dualSlots=6/6 missing=0 decisive=[(4, 0.31), (6, 0.26)] -> RULED_OUT
+    cand col 26: curNorm=[0.18, 0.36, 0.31, 0.55, 0.45, 0.72] curSup=[True, True, True, True, True, True]
+               vs O@11: max|d|=0.31 dualSlots=6/6 missing=0 decisive=[(4, 0.31), (6, 0.26)] -> RULED_OUT
+  Gate B: normal D=2870.0 B=56400.0 calibVisible d4=True b4=True | current D=2870.0 B=56400.0 d4=True b4=True
+    ORIGINAL N1 ref col11 gateB norm rows3-8: [0.79, 0.34, 0.62, 0.22, 0.54, 0.28] sup=[True, True, True, True, True, True]
+    cand col 11: curNorm=[0.49, 0.34, 0.62, 0.22, 0.25, 0.28] curSup=[True, True, True, True, True, True]
+               vs O@11: max|d|=0.3 dualSlots=6/6 missing=0 decisive=[(3, 0.3), (7, 0.29)] -> RULED_OUT
+    cand col 12: curNorm=[0.49, 0.34, 0.62, 0.22, 0.25, 0.28] curSup=[True, True, True, True, True, True]
+               vs O@11: max|d|=0.3 dualSlots=6/6 missing=0 decisive=[(3, 0.3), (7, 0.29)] -> RULED_OUT
+    cand col 24: curNorm=[0.49, 0.34, 0.62, 0.22, 0.25, 0.28] curSup=[True, True, True, True, True, True]
+               vs O@11: max|d|=0.3 dualSlots=6/6 missing=0 decisive=[(3, 0.3), (7, 0.29)] -> RULED_OUT
+    cand col 25: curNorm=[0.49, 0.34, 0.62, 0.22, 0.25, 0.28] curSup=[True, True, True, True, True, True]
+               vs O@11: max|d|=0.3 dualSlots=6/6 missing=0 decisive=[(3, 0.3), (7, 0.29)] -> RULED_OUT
+    cand col 26: curNorm=[0.49, 0.34, 0.62, 0.22, 0.25, 0.28] curSup=[True, True, True, True, True, True]
+               vs O@11: max|d|=0.3 dualSlots=6/6 missing=0 decisive=[(3, 0.3), (7, 0.29)] -> RULED_OUT
+
+saved /workspace/c06work/out/b6x_code_evidence.json
+
+================ COMBINED CANDIDATE ATTRIBUTION ================
+candidate A-line 11: RULED OUT dualComparisons=64 maxDelta=0.3100 decisiveCount=12 missingCellCount=8
+    decisive: B62 gateA row4 delta=0.3100 excess=0.2530
+    decisive: B62 gateA row6 delta=0.2600 excess=0.2030
+    decisive: B62 gateB row3 delta=0.3000 excess=0.2430
+    decisive: B62 gateB row7 delta=0.2900 excess=0.2330
+    decisive: B64 gateA row4 delta=0.3100 excess=0.2530
+    decisive: B64 gateA row6 delta=0.2600 excess=0.2030
+candidate A-line 12: RULED OUT dualComparisons=68 maxDelta=0.3100 decisiveCount=20 missingCellCount=4
+    decisive: B61 gateA row4 delta=0.3100 excess=0.2530
+    decisive: B61 gateA row6 delta=0.2600 excess=0.2030
+    decisive: B61 gateB row3 delta=0.3000 excess=0.2430
+    decisive: B61 gateB row7 delta=0.2900 excess=0.2330
+    decisive: B62 gateA row4 delta=0.3100 excess=0.2530
+    decisive: B62 gateA row6 delta=0.2600 excess=0.2030
+candidate A-line 24: RULED OUT dualComparisons=64 maxDelta=0.3100 decisiveCount=12 missingCellCount=8
+    decisive: B61 gateA row4 delta=0.3100 excess=0.2530
+    decisive: B61 gateA row6 delta=0.2600 excess=0.2030
+    decisive: B61 gateB row3 delta=0.3000 excess=0.2430
+    decisive: B61 gateB row7 delta=0.2900 excess=0.2330
+    decisive: B65 gateA row4 delta=0.3100 excess=0.2530
+    decisive: B65 gateA row6 delta=0.2600 excess=0.2030
+candidate A-line 25: RULED OUT dualComparisons=68 maxDelta=0.3100 decisiveCount=20 missingCellCount=4
+    decisive: B61 gateA row4 delta=0.3100 excess=0.2530
+    decisive: B61 gateA row6 delta=0.2600 excess=0.2030
+    decisive: B61 gateB row3 delta=0.3000 excess=0.2430
+    decisive: B61 gateB row7 delta=0.2900 excess=0.2330
+    decisive: B62 gateA row4 delta=0.3100 excess=0.2530
+    decisive: B62 gateA row6 delta=0.2600 excess=0.2030
+candidate A-line 26: RULED OUT dualComparisons=72 maxDelta=0.3100 decisiveCount=24 missingCellCount=0
+    decisive: B61 gateA row4 delta=0.3100 excess=0.2530
+    decisive: B61 gateA row6 delta=0.2600 excess=0.2030
+    decisive: B61 gateB row3 delta=0.3000 excess=0.2430
+    decisive: B61 gateB row7 delta=0.2900 excess=0.2330
+    decisive: B62 gateA row4 delta=0.3100 excess=0.2530
+    decisive: B62 gateA row6 delta=0.2600 excess=0.2030
+SURVIVING CANDIDATES: []

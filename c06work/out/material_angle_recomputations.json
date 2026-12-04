@@ -1,0 +1,259 @@
+{
+ "main+pos20 ALL default sites": {
+  "error": "TypeError: unsupported format string passed to NoneType.__format__"
+ },
+ "main+neg20 ALL default sites": {
+  "error": "TypeError: unsupported format string passed to NoneType.__format__"
+ },
+ "main+low4 ALL default sites": {
+  "actual_first_optical_camera_archive_sha256": "88a1e8187b57c49d2fb1f962070507c90018bf5ac8864a95390c62a1cb2774b1",
+  "actual_second_optical_camera_archive_sha256": "7efbea49f55b7abe86dbdc4b1d186fbba6d4dde172d0a69ee2c65e31c1bc542f",
+  "same_inert_material": "transparent-laminated-gauge-C06",
+  "verified_original_geometry_use": "corresponding declared normal and second surface stations in ordinary workbench",
+  "optical_delay_error_bound_mm": 0.00057,
+  "ordinary_reported_matched_angle_material_depths": [
+   {
+    "observed_registered_front_surface_layer_site": "N1",
+    "first_optical_original_Aline": 11,
+    "declared_second_ordinary_front_surface_Aline": 11,
+    "original_normal_optical_layer_gap_mm": 0.41200025914756944,
+    "independent_tilted_optical_delay_mm": 0.4115882545922499,
+    "original_fit_spectral_residuals": [
+     0.0013736009930962335,
+     0.0013741575456229704
+    ],
+    "physical_observed_depth_mm": 0.2640715599493578,
+    "physical_observed_depth_interval_mm": [
+     0.0,
+     0.5125274352728376
+    ],
+    "measured_group_refractive_index_from_same_ray": 1.5601841380668957,
+    "recorded_witness_angle_degrees": 4.0,
+    "optical_delay_thickness_decision": "too little measured optical sensitivity to establish the material depth"
+   },
+   {
+    "observed_registered_front_surface_layer_site": "N2",
+    "first_optical_original_Aline": 27,
+    "declared_second_ordinary_front_surface_Aline": 27,
+    "original_normal_optical_layer_gap_mm": 0.41200001069973,
+    "independent_tilted_optical_delay_mm": 0.41160160631116,
+    "original_fit_spectral_residuals": [
+     0.0013977338976233775,
+     0.0013973605958239612
+    ],
+    "physical_observed_depth_mm": 0.2596785836081451,
+    "physical_observed_depth_interval_mm": [
+     0.0,
+     0.5102809223913625
+    ],
+    "measured_group_refractive_index_from_same_ray": 1.5865767787821805,
+    "recorded_witness_angle_degrees": 4.0,
+    "optical_delay_thickness_decision": "too little measured optical sensitivity to establish the material depth"
+   },
+   {
+    "observed_registered_front_surface_layer_site": "S1",
+    "first_optical_original_Aline": 46,
+    "declared_second_ordinary_front_surface_Aline": 46,
+    "original_normal_optical_layer_gap_mm": 0.4009990315305284,
+    "independent_tilted_optical_delay_mm": 0.40061111984801523,
+    "original_fit_spectral_residuals": [
+     0.001351357445646399,
+     0.0013526084597608636
+    ],
+    "physical_observed_depth_mm": 0.2527921102409863,
+    "physical_observed_depth_interval_mm": [
+     0.0,
+     0.5017024380021143
+    ],
+    "measured_group_refractive_index_from_same_ray": 1.5862798532290296,
+    "recorded_witness_angle_degrees": 4.0,
+    "optical_delay_thickness_decision": "too little measured optical sensitivity to establish the material depth"
+   },
+   {
+    "observed_registered_front_surface_layer_site": "S2",
+    "first_optical_original_Aline": 61,
+    "declared_second_ordinary_front_surface_Aline": 61,
+    "original_normal_optical_layer_gap_mm": 0.42899965284356845,
+    "independent_tilted_optical_delay_mm": 0.4285028959141294,
+    "original_fit_spectral_residuals": [
+     0.0013382095107438324,
+     0.0013372005402522923
+    ],
+    "physical_observed_depth_mm": 0.2958728794249875,
+    "physical_observed_depth_interval_mm": [
+     0.0,
+     0.5370630642628993
+    ],
+    "measured_group_refractive_index_from_same_ray": 1.4499458472750373,
+    "recorded_witness_angle_degrees": 4.0,
+    "optical_delay_thickness_decision": "too little measured optical sensitivity to establish the material depth"
+   }
+  ],
+  "current_physical_material_thickness_tolerance_mm": [
+   0.235,
+   0.28
+  ]
+ },
+ "main+return ALL default sites": {
+  "error": "TypeError: unsupported format string passed to NoneType.__format__"
+ },
+ "main+north N1,N2 same cols": {
+  "actual_first_optical_camera_archive_sha256": "88a1e8187b57c49d2fb1f962070507c90018bf5ac8864a95390c62a1cb2774b1",
+  "actual_second_optical_camera_archive_sha256": "9f267c0340099f15833cfbc82f3c90139fcfe80ccf942ec4d5e6cde9e1ab6ed8",
+  "same_inert_material": "transparent-laminated-gauge-C06",
+  "verified_original_geometry_use": "corresponding declared normal and second surface stations in ordinary workbench",
+  "optical_delay_error_bound_mm": 0.00057,
+  "ordinary_reported_matched_angle_material_depths": [
+   {
+    "observed_registered_front_surface_layer_site": "N1",
+    "first_optical_original_Aline": 11,
+    "declared_second_ordinary_front_surface_Aline": 11,
+    "original_normal_optical_layer_gap_mm": 0.41200025914756944,
+    "independent_tilted_optical_delay_mm": 0.4002079559351833,
+    "original_fit_spectral_residuals": [
+     0.0013736009930962335,
+     4.896529190007867e-06
+    ],
+    "physical_observed_depth_mm": 0.2641055168693783,
+    "physical_observed_depth_interval_mm": [
+     0.2510151386278769,
+     0.27657702048671917
+    ],
+    "measured_group_refractive_index_from_same_ray": 1.5599835400308475,
+    "recorded_witness_angle_degrees": 21.75,
+    "optical_delay_thickness_decision": "measured entire physical interval lies inside material tolerance"
+   },
+   {
+    "observed_registered_front_surface_layer_site": "N2",
+    "first_optical_original_Aline": 27,
+    "declared_second_ordinary_front_surface_Aline": 27,
+    "original_normal_optical_layer_gap_mm": 0.41200001069973,
+    "independent_tilted_optical_delay_mm": 0.4005968725009097,
+    "original_fit_spectral_residuals": [
+     0.0013977338976233775,
+     4.927112080469984e-06
+    ],
+    "physical_observed_depth_mm": 0.2597731349630997,
+    "physical_observed_depth_interval_mm": [
+     0.2464462022901702,
+     0.2724489542535746
+    ],
+    "measured_group_refractive_index_from_same_ray": 1.5859993018841376,
+    "recorded_witness_angle_degrees": 21.75,
+    "optical_delay_thickness_decision": "measured entire physical interval lies inside material tolerance"
+   }
+  ],
+  "current_physical_material_thickness_tolerance_mm": [
+   0.235,
+   0.28
+  ]
+ },
+ "main+south S1,S2 same cols": {
+  "actual_first_optical_camera_archive_sha256": "88a1e8187b57c49d2fb1f962070507c90018bf5ac8864a95390c62a1cb2774b1",
+  "actual_second_optical_camera_archive_sha256": "d7480b6a2aa0ece56b5a4f5f122df3d0fca2b5c33bd279fd930ce3ebf6871c8f",
+  "same_inert_material": "transparent-laminated-gauge-C06",
+  "verified_original_geometry_use": "corresponding declared normal and second surface stations in ordinary workbench",
+  "optical_delay_error_bound_mm": 0.00057,
+  "ordinary_reported_matched_angle_material_depths": [
+   {
+    "observed_registered_front_surface_layer_site": "S1",
+    "first_optical_original_Aline": 46,
+    "declared_second_ordinary_front_surface_Aline": 46,
+    "original_normal_optical_layer_gap_mm": 0.4009990315305284,
+    "independent_tilted_optical_delay_mm": 0.38938920734741045,
+    "original_fit_spectral_residuals": [
+     0.001351357445646399,
+     4.941936313628941e-06
+    ],
+    "physical_observed_depth_mm": 0.25298611205034655,
+    "physical_observed_depth_interval_mm": [
+     0.240244555138228,
+     0.26511601141224106
+    ],
+    "measured_group_refractive_index_from_same_ray": 1.5850634182271868,
+    "recorded_witness_angle_degrees": -22.25,
+    "optical_delay_thickness_decision": "measured entire physical interval lies inside material tolerance"
+   },
+   {
+    "observed_registered_front_surface_layer_site": "S2",
+    "first_optical_original_Aline": 61,
+    "declared_second_ordinary_front_surface_Aline": 61,
+    "original_normal_optical_layer_gap_mm": 0.42899965284356845,
+    "independent_tilted_optical_delay_mm": 0.41411445057734364,
+    "original_fit_spectral_residuals": [
+     0.0013382095107438324,
+     4.953998198068006e-06
+    ],
+    "physical_observed_depth_mm": 0.2958585823573495,
+    "physical_observed_depth_interval_mm": [
+     0.284303606731358,
+     0.3069789255120658
+    ],
+    "measured_group_refractive_index_from_same_ray": 1.4500159144459293,
+    "recorded_witness_angle_degrees": -22.25,
+    "optical_delay_thickness_decision": "measured entire physical interval lies outside material tolerance"
+   }
+  ],
+  "current_physical_material_thickness_tolerance_mm": [
+   0.235,
+   0.28
+  ]
+ },
+ "main+north ALL four same cols": {
+  "error": "TypeError: unsupported format string passed to NoneType.__format__"
+ },
+ "main+south ALL four same cols": {
+  "error": "TypeError: unsupported format string passed to NoneType.__format__"
+ },
+ "main+return N1:[11,11],N2:[27,27]": {
+  "actual_first_optical_camera_archive_sha256": "88a1e8187b57c49d2fb1f962070507c90018bf5ac8864a95390c62a1cb2774b1",
+  "actual_second_optical_camera_archive_sha256": "564da8d0edf0280092a4a54a046dd032800ff4b6c17a01f85763d220550a1f4e",
+  "same_inert_material": "transparent-laminated-gauge-C06",
+  "verified_original_geometry_use": "corresponding declared normal and second surface stations in ordinary workbench",
+  "optical_delay_error_bound_mm": 0.00057,
+  "ordinary_reported_matched_angle_material_depths": [
+   {
+    "observed_registered_front_surface_layer_site": "N1",
+    "first_optical_original_Aline": 11,
+    "declared_second_ordinary_front_surface_Aline": 11,
+    "original_normal_optical_layer_gap_mm": 0.41200025914756944,
+    "independent_tilted_optical_delay_mm": 0.4036702379936641,
+    "original_fit_spectral_residuals": [
+     0.0013736009930962335,
+     0.0013736202994989735
+    ],
+    "physical_observed_depth_mm": 0.2597789660023234,
+    "physical_observed_depth_interval_mm": [
+     0.2413492845627483,
+     0.2769850992301255
+    ],
+    "measured_group_refractive_index_from_same_ray": 1.5859646586778877,
+    "recorded_witness_angle_degrees": 18.5,
+    "optical_delay_thickness_decision": "measured entire physical interval lies inside material tolerance"
+   },
+   {
+    "observed_registered_front_surface_layer_site": "N2",
+    "first_optical_original_Aline": 27,
+    "declared_second_ordinary_front_surface_Aline": 27,
+    "original_normal_optical_layer_gap_mm": 0.41200001069973,
+    "independent_tilted_optical_delay_mm": 0.40367042345616533,
+    "original_fit_spectral_residuals": [
+     0.0013977338976233775,
+     0.0013973692498218573
+    ],
+    "physical_observed_depth_mm": 0.25977218994854706,
+    "physical_observed_depth_interval_mm": [
+     0.24134199254490546,
+     0.2769787428229522
+    ],
+    "measured_group_refractive_index_from_same_ray": 1.5860050715256881,
+    "recorded_witness_angle_degrees": 18.5,
+    "optical_delay_thickness_decision": "measured entire physical interval lies inside material tolerance"
+   }
+  ],
+  "current_physical_material_thickness_tolerance_mm": [
+   0.235,
+   0.28
+  ]
+ }
+}

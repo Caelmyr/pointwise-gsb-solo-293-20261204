@@ -1,0 +1,306 @@
+{
+ "paths": {
+  "main": {
+   "N1": {
+    "actual_native_camera_station": 11,
+    "original_optical_reflection_qualified": true,
+    "first_optical_delay_layer_mm": 0.19968260780249059,
+    "second_optical_delay_layer_mm": 0.61168286695006,
+    "actual_optical_layer_interval_mm": 0.41200025914756944,
+    "measured_detector_coverage_fraction": 1.0,
+    "native_bins_effectively_measured": 1024,
+    "measured_optical_two_reflector_residual_rms": 0.0013736009930962335,
+    "original_plane_has_signed_quadrature": false
+   },
+   "N2": {
+    "actual_native_camera_station": 27,
+    "original_optical_reflection_qualified": true,
+    "first_optical_delay_layer_mm": 0.19730678448816907,
+    "second_optical_delay_layer_mm": 0.6093067951878991,
+    "actual_optical_layer_interval_mm": 0.41200001069973,
+    "measured_detector_coverage_fraction": 1.0,
+    "native_bins_effectively_measured": 1024,
+    "measured_optical_two_reflector_residual_rms": 0.0013977338976233775,
+    "original_plane_has_signed_quadrature": false
+   },
+   "S1": {
+    "actual_native_camera_station": 46,
+    "original_optical_reflection_qualified": true,
+    "first_optical_delay_layer_mm": 0.18383668262793632,
+    "second_optical_delay_layer_mm": 0.5848357141584647,
+    "actual_optical_layer_interval_mm": 0.4009990315305284,
+    "measured_detector_coverage_fraction": 1.0,
+    "native_bins_effectively_measured": 1024,
+    "measured_optical_two_reflector_residual_rms": 0.001351357445646399,
+    "original_plane_has_signed_quadrature": false
+   },
+   "S2": {
+    "actual_native_camera_station": 61,
+    "original_optical_reflection_qualified": true,
+    "first_optical_delay_layer_mm": 0.18684273516030692,
+    "second_optical_delay_layer_mm": 0.6158423880038754,
+    "actual_optical_layer_interval_mm": 0.42899965284356845,
+    "measured_detector_coverage_fraction": 1.0,
+    "native_bins_effectively_measured": 1024,
+    "measured_optical_two_reflector_residual_rms": 0.0013382095107438324,
+    "original_plane_has_signed_quadrature": false
+   }
+  },
+  "north-arm": {
+   "N1": {
+    "actual_native_camera_station": 11,
+    "original_optical_reflection_qualified": true,
+    "first_optical_delay_layer_mm": 0.19968260956566938,
+    "second_optical_delay_layer_mm": 0.5998905655008527,
+    "actual_optical_layer_interval_mm": 0.4002079559351833,
+    "measured_detector_coverage_fraction": 1.0,
+    "native_bins_effectively_measured": 1024,
+    "measured_optical_two_reflector_residual_rms": 4.896529190007867e-06,
+    "original_plane_has_signed_quadrature": false
+   },
+   "N2": {
+    "actual_native_camera_station": 27,
+    "original_optical_reflection_qualified": true,
+    "first_optical_delay_layer_mm": 0.19730678401371568,
+    "second_optical_delay_layer_mm": 0.5979036565146254,
+    "actual_optical_layer_interval_mm": 0.4005968725009097,
+    "measured_detector_coverage_fraction": 1.0,
+    "native_bins_effectively_measured": 1024,
+    "measured_optical_two_reflector_residual_rms": 4.927112080469984e-06,
+    "original_plane_has_signed_quadrature": false
+   },
+   "S1": {
+    "actual_native_camera_station": 46,
+    "original_optical_reflection_qualified": false,
+    "native_bins_effectively_measured": 0,
+    "first_optical_delay_layer_mm": null,
+    "second_optical_delay_layer_mm": null,
+    "actual_optical_layer_interval_mm": null,
+    "measured_detector_coverage_fraction": 0.0
+   },
+   "S2": {
+    "actual_native_camera_station": 61,
+    "original_optical_reflection_qualified": false,
+    "native_bins_effectively_measured": 0,
+    "first_optical_delay_layer_mm": null,
+    "second_optical_delay_layer_mm": null,
+    "actual_optical_layer_interval_mm": null,
+    "measured_detector_coverage_fraction": 0.0
+   }
+  },
+  "south-arm": {
+   "N1": {
+    "actual_native_camera_station": 11,
+    "original_optical_reflection_qualified": false,
+    "native_bins_effectively_measured": 0,
+    "first_optical_delay_layer_mm": null,
+    "second_optical_delay_layer_mm": null,
+    "actual_optical_layer_interval_mm": null,
+    "measured_detector_coverage_fraction": 0.0
+   },
+   "N2": {
+    "actual_native_camera_station": 27,
+    "original_optical_reflection_qualified": false,
+    "native_bins_effectively_measured": 0,
+    "first_optical_delay_layer_mm": null,
+    "second_optical_delay_layer_mm": null,
+    "actual_optical_layer_interval_mm": null,
+    "measured_detector_coverage_fraction": 0.0
+   },
+   "S1": {
+    "actual_native_camera_station": 46,
+    "original_optical_reflection_qualified": true,
+    "first_optical_delay_layer_mm": 0.18383668092490982,
+    "second_optical_delay_layer_mm": 0.5732258882723202,
+    "actual_optical_layer_interval_mm": 0.38938920734741045,
+    "measured_detector_coverage_fraction": 1.0,
+    "native_bins_effectively_measured": 1024,
+    "measured_optical_two_reflector_residual_rms": 4.941936313628941e-06,
+    "original_plane_has_signed_quadrature": false
+   },
+   "S2": {
+    "actual_native_camera_station": 61,
+    "original_optical_reflection_qualified": true,
+    "first_optical_delay_layer_mm": 0.18684273593649706,
+    "second_optical_delay_layer_mm": 0.6009571865138407,
+    "actual_optical_layer_interval_mm": 0.41411445057734364,
+    "measured_detector_coverage_fraction": 1.0,
+    "native_bins_effectively_measured": 1024,
+    "measured_optical_two_reflector_residual_rms": 4.953998198068006e-06,
+    "original_plane_has_signed_quadrature": false
+   }
+  },
+  "return": {
+   "N1": {
+    "actual_native_camera_station": 11,
+    "original_optical_reflection_qualified": true,
+    "first_optical_delay_layer_mm": 0.1996826079210573,
+    "second_optical_delay_layer_mm": 0.6033528459147214,
+    "actual_optical_layer_interval_mm": 0.4036702379936641,
+    "measured_detector_coverage_fraction": 1.0,
+    "native_bins_effectively_measured": 1024,
+    "measured_optical_two_reflector_residual_rms": 0.0013736202994989735,
+    "original_plane_has_signed_quadrature": false
+   },
+   "N2": {
+    "actual_native_camera_station": 27,
+    "original_optical_reflection_qualified": true,
+    "first_optical_delay_layer_mm": 0.19730678099098156,
+    "second_optical_delay_layer_mm": 0.6009772044471469,
+    "actual_optical_layer_interval_mm": 0.40367042345616533,
+    "measured_detector_coverage_fraction": 1.0,
+    "native_bins_effectively_measured": 1024,
+    "measured_optical_two_reflector_residual_rms": 0.0013973692498218573,
+    "original_plane_has_signed_quadrature": false
+   },
+   "S1": {
+    "actual_native_camera_station": 46,
+    "original_optical_reflection_qualified": false,
+    "native_bins_effectively_measured": 0,
+    "first_optical_delay_layer_mm": null,
+    "second_optical_delay_layer_mm": null,
+    "actual_optical_layer_interval_mm": null,
+    "measured_detector_coverage_fraction": 0.0
+   },
+   "S2": {
+    "actual_native_camera_station": 61,
+    "original_optical_reflection_qualified": false,
+    "native_bins_effectively_measured": 0,
+    "first_optical_delay_layer_mm": null,
+    "second_optical_delay_layer_mm": null,
+    "actual_optical_layer_interval_mm": null,
+    "measured_detector_coverage_fraction": 0.0
+   }
+  },
+  "pos20": {
+   "N1": {
+    "actual_native_camera_station": 11,
+    "original_optical_reflection_qualified": true,
+    "first_optical_delay_layer_mm": 0.1996826114957239,
+    "second_optical_delay_layer_mm": 0.601659152325081,
+    "actual_optical_layer_interval_mm": 0.4019765408293572,
+    "measured_detector_coverage_fraction": 1.0,
+    "native_bins_effectively_measured": 1024,
+    "measured_optical_two_reflector_residual_rms": 0.0013745291030025967,
+    "original_plane_has_signed_quadrature": false
+   },
+   "N2": {
+    "actual_native_camera_station": 27,
+    "original_optical_reflection_qualified": true,
+    "first_optical_delay_layer_mm": 0.19730678458617412,
+    "second_optical_delay_layer_mm": 0.5996117408594074,
+    "actual_optical_layer_interval_mm": 0.40230495627323326,
+    "measured_detector_coverage_fraction": 1.0,
+    "native_bins_effectively_measured": 1024,
+    "measured_optical_two_reflector_residual_rms": 0.001395698405619235,
+    "original_plane_has_signed_quadrature": false
+   },
+   "S1": {
+    "actual_native_camera_station": 46,
+    "original_optical_reflection_qualified": false,
+    "native_bins_effectively_measured": 0,
+    "first_optical_delay_layer_mm": null,
+    "second_optical_delay_layer_mm": null,
+    "actual_optical_layer_interval_mm": null,
+    "measured_detector_coverage_fraction": 0.0
+   },
+   "S2": {
+    "actual_native_camera_station": 61,
+    "original_optical_reflection_qualified": false,
+    "native_bins_effectively_measured": 0,
+    "first_optical_delay_layer_mm": null,
+    "second_optical_delay_layer_mm": null,
+    "actual_optical_layer_interval_mm": null,
+    "measured_detector_coverage_fraction": 0.0
+   }
+  },
+  "neg20": {
+   "N1": {
+    "actual_native_camera_station": 11,
+    "original_optical_reflection_qualified": false,
+    "native_bins_effectively_measured": 0,
+    "first_optical_delay_layer_mm": null,
+    "second_optical_delay_layer_mm": null,
+    "actual_optical_layer_interval_mm": null,
+    "measured_detector_coverage_fraction": 0.0
+   },
+   "N2": {
+    "actual_native_camera_station": 27,
+    "original_optical_reflection_qualified": false,
+    "native_bins_effectively_measured": 0,
+    "first_optical_delay_layer_mm": null,
+    "second_optical_delay_layer_mm": null,
+    "actual_optical_layer_interval_mm": null,
+    "measured_detector_coverage_fraction": 0.0
+   },
+   "S1": {
+    "actual_native_camera_station": 46,
+    "original_optical_reflection_qualified": true,
+    "first_optical_delay_layer_mm": 0.1838366840094961,
+    "second_optical_delay_layer_mm": 0.5753896051076282,
+    "actual_optical_layer_interval_mm": 0.39155292109813206,
+    "measured_detector_coverage_fraction": 1.0,
+    "native_bins_effectively_measured": 1024,
+    "measured_optical_two_reflector_residual_rms": 0.0013558299441986076,
+    "original_plane_has_signed_quadrature": false
+   },
+   "S2": {
+    "actual_native_camera_station": 61,
+    "original_optical_reflection_qualified": true,
+    "first_optical_delay_layer_mm": 0.18684273601533477,
+    "second_optical_delay_layer_mm": 0.6037378381240719,
+    "actual_optical_layer_interval_mm": 0.41689510210873715,
+    "measured_detector_coverage_fraction": 1.0,
+    "native_bins_effectively_measured": 1024,
+    "measured_optical_two_reflector_residual_rms": 0.0013392552233265182,
+    "original_plane_has_signed_quadrature": false
+   }
+  },
+  "low4": {
+   "N1": {
+    "actual_native_camera_station": 11,
+    "original_optical_reflection_qualified": true,
+    "first_optical_delay_layer_mm": 0.19968261112682015,
+    "second_optical_delay_layer_mm": 0.6112708657190701,
+    "actual_optical_layer_interval_mm": 0.4115882545922499,
+    "measured_detector_coverage_fraction": 1.0,
+    "native_bins_effectively_measured": 1024,
+    "measured_optical_two_reflector_residual_rms": 0.0013741575456229704,
+    "original_plane_has_signed_quadrature": false
+   },
+   "N2": {
+    "actual_native_camera_station": 27,
+    "original_optical_reflection_qualified": true,
+    "first_optical_delay_layer_mm": 0.19730678173106003,
+    "second_optical_delay_layer_mm": 0.60890838804222,
+    "actual_optical_layer_interval_mm": 0.41160160631116,
+    "measured_detector_coverage_fraction": 1.0,
+    "native_bins_effectively_measured": 1024,
+    "measured_optical_two_reflector_residual_rms": 0.0013973605958239612,
+    "original_plane_has_signed_quadrature": false
+   },
+   "S1": {
+    "actual_native_camera_station": 46,
+    "original_optical_reflection_qualified": true,
+    "first_optical_delay_layer_mm": 0.18383668355682625,
+    "second_optical_delay_layer_mm": 0.5844478034048415,
+    "actual_optical_layer_interval_mm": 0.40061111984801523,
+    "measured_detector_coverage_fraction": 1.0,
+    "native_bins_effectively_measured": 1024,
+    "measured_optical_two_reflector_residual_rms": 0.0013526084597608636,
+    "original_plane_has_signed_quadrature": false
+   },
+   "S2": {
+    "actual_native_camera_station": 61,
+    "original_optical_reflection_qualified": true,
+    "first_optical_delay_layer_mm": 0.18684273316409158,
+    "second_optical_delay_layer_mm": 0.615345629078221,
+    "actual_optical_layer_interval_mm": 0.4285028959141294,
+    "measured_detector_coverage_fraction": 1.0,
+    "native_bins_effectively_measured": 1024,
+    "measured_optical_two_reflector_residual_rms": 0.0013372005402522923,
+    "original_plane_has_signed_quadrature": false
+   }
+  }
+ }
+}
