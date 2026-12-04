@@ -1,0 +1,106 @@
+{
+ "independently_calibrated_optical_step_samples": [
+  {
+   "original_material_reference_id": "optically-gauged-step-26",
+   "reference_original_camera_Aline": 26,
+   "independently_measured_one_way_optical_gap_mm": 0.256,
+   "independent_reference_optical_absolute_error_mm": 0.00032,
+   "original_standard_use": "fit",
+   "native_observed_mirror_depth_windows_mm": [
+    [
+     0.165,
+     0.20099999999999998
+    ],
+    [
+     0.41712864,
+     0.46112864000000003
+    ]
+   ]
+  },
+  {
+   "original_material_reference_id": "optically-gauged-step-27",
+   "reference_original_camera_Aline": 27,
+   "independently_measured_one_way_optical_gap_mm": 0.322,
+   "independent_reference_optical_absolute_error_mm": 0.00032,
+   "original_standard_use": "fit",
+   "native_observed_mirror_depth_windows_mm": [
+    [
+     0.165,
+     0.20099999999999998
+    ],
+    [
+     0.48314117999999995,
+     0.52714118
+    ]
+   ]
+  },
+  {
+   "original_material_reference_id": "optically-gauged-step-28",
+   "reference_original_camera_Aline": 28,
+   "independently_measured_one_way_optical_gap_mm": 0.395,
+   "independent_reference_optical_absolute_error_mm": 0.00032,
+   "original_standard_use": "held",
+   "native_observed_mirror_depth_windows_mm": [
+    [
+     0.165,
+     0.20099999999999998
+    ],
+    [
+     0.55615505,
+     0.60015505
+    ]
+   ]
+  },
+  {
+   "original_material_reference_id": "optically-gauged-step-29",
+   "reference_original_camera_Aline": 29,
+   "independently_measured_one_way_optical_gap_mm": 0.455,
+   "independent_reference_optical_absolute_error_mm": 0.00032,
+   "original_standard_use": "fit",
+   "native_observed_mirror_depth_windows_mm": [
+    [
+     0.165,
+     0.20099999999999998
+    ],
+    [
+     0.6161664499999999,
+     0.66016645
+    ]
+   ]
+  },
+  {
+   "original_material_reference_id": "optically-gauged-step-30",
+   "reference_original_camera_Aline": 30,
+   "independently_measured_one_way_optical_gap_mm": 0.532,
+   "independent_reference_optical_absolute_error_mm": 0.00032,
+   "original_standard_use": "held",
+   "native_observed_mirror_depth_windows_mm": [
+    [
+     0.165,
+     0.20099999999999998
+    ],
+    [
+     0.6931810799999999,
+     0.7371810799999999
+    ]
+   ]
+  },
+  {
+   "original_material_reference_id": "optically-gauged-step-31",
+   "reference_original_camera_Aline": 31,
+   "independently_measured_one_way_optical_gap_mm": 0.584,
+   "independent_reference_optical_absolute_error_mm": 0.00032,
+   "original_standard_use": "fit",
+   "native_observed_mirror_depth_windows_mm": [
+    [
+     0.165,
+     0.20099999999999998
+    ],
+    [
+     0.7451909599999998,
+     0.7891909599999999
+    ]
+   ]
+  }
+ ]
+}

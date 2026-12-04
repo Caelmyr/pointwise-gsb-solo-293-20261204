@@ -1,0 +1,58 @@
+{
+ "original_independently_measured_photon_pairs": [
+  {
+   "native_independent_photon_pair_id": "laser-pair-00",
+   "separate_native_camera_flat_exposures": [
+    "calibration/photon-transfer-case-00-A.png",
+    "calibration/photon-transfer-case-00-B.png"
+   ],
+   "original_independently_monitored_source_flux": 0.0,
+   "original_pair_transfer_calibration_role": "dark"
+  },
+  {
+   "native_independent_photon_pair_id": "laser-pair-01",
+   "separate_native_camera_flat_exposures": [
+    "calibration/photon-transfer-case-01-A.png",
+    "calibration/photon-transfer-case-01-B.png"
+   ],
+   "original_independently_monitored_source_flux": 0.17,
+   "original_pair_transfer_calibration_role": "fit"
+  },
+  {
+   "native_independent_photon_pair_id": "laser-pair-02",
+   "separate_native_camera_flat_exposures": [
+    "calibration/photon-transfer-case-02-A.png",
+    "calibration/photon-transfer-case-02-B.png"
+   ],
+   "original_independently_monitored_source_flux": 0.31,
+   "original_pair_transfer_calibration_role": "fit"
+  },
+  {
+   "native_independent_photon_pair_id": "laser-pair-03",
+   "separate_native_camera_flat_exposures": [
+    "calibration/photon-transfer-case-03-A.png",
+    "calibration/photon-transfer-case-03-B.png"
+   ],
+   "original_independently_monitored_source_flux": 0.47,
+   "original_pair_transfer_calibration_role": "fit"
+  },
+  {
+   "native_independent_photon_pair_id": "laser-pair-04",
+   "separate_native_camera_flat_exposures": [
+    "calibration/photon-transfer-case-04-A.png",
+    "calibration/photon-transfer-case-04-B.png"
+   ],
+   "original_independently_monitored_source_flux": 0.62,
+   "original_pair_transfer_calibration_role": "fit"
+  },
+  {
+   "native_independent_photon_pair_id": "laser-pair-05",
+   "separate_native_camera_flat_exposures": [
+    "calibration/photon-transfer-case-05-A.png",
+    "calibration/photon-transfer-case-05-B.png"
+   ],
+   "original_independently_monitored_source_flux": 0.38,
+   "original_pair_transfer_calibration_role": "held"
+  }
+ ]
+}

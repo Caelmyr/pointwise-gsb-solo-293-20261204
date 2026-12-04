@@ -1,0 +1,287 @@
+{
+  "arm": {
+    "thin": {
+      "feasible_r_interval_mm": [
+        -0.098998,
+        -0.060998
+      ],
+      "recorded_replay_command_mm": -0.08,
+      "command_on_0.01_tick": true,
+      "inside_physical_offset_limits": true,
+      "settle_tolerance_mm": 0.008,
+      "command_control_window_mm": [
+        -0.088,
+        -0.072
+      ],
+      "layers": [
+        {
+          "layer": "T1",
+          "physical_depth_mm": 0.134002,
+          "required_window_mm": [
+            0.199,
+            0.229
+          ],
+          "model_delay_extreme_mm": [
+            0.20200200000000001,
+            0.226002
+          ],
+          "inside_protection_band": true,
+          "inside_certified_fit_band": true,
+          "window_margin_mm": [
+            0.0030020000000000047,
+            0.0029980000000000007
+          ]
+        },
+        {
+          "layer": "T2",
+          "physical_depth_mm": 0.538002,
+          "required_window_mm": [
+            0.603,
+            0.633
+          ],
+          "model_delay_extreme_mm": [
+            0.6060019999999999,
+            0.630002
+          ],
+          "inside_protection_band": true,
+          "inside_certified_fit_band": true,
+          "window_margin_mm": [
+            0.003001999999999949,
+            0.002998000000000056
+          ]
+        }
+      ]
+    },
+    "deep": {
+      "feasible_r_interval_mm": [
+        1.041003,
+        1.078998
+      ],
+      "recorded_replay_command_mm": 1.06,
+      "command_on_0.01_tick": true,
+      "inside_physical_offset_limits": true,
+      "settle_tolerance_mm": 0.008,
+      "command_control_window_mm": [
+        1.052,
+        1.068
+      ],
+      "layers": [
+        {
+          "layer": "D1",
+          "physical_depth_mm": 1.267003,
+          "required_window_mm": [
+            0.192,
+            0.222
+          ],
+          "model_delay_extreme_mm": [
+            0.19500300000000004,
+            0.21900300000000006
+          ],
+          "inside_protection_band": true,
+          "inside_certified_fit_band": true,
+          "window_margin_mm": [
+            0.0030030000000000334,
+            0.002996999999999944
+          ]
+        },
+        {
+          "layer": "D2",
+          "physical_depth_mm": 1.450998,
+          "required_window_mm": [
+            0.376,
+            0.406
+          ],
+          "model_delay_extreme_mm": [
+            0.37899799999999995,
+            0.40299799999999997
+          ],
+          "inside_protection_band": true,
+          "inside_certified_fit_band": true,
+          "window_margin_mm": [
+            0.002997999999999945,
+            0.00300200000000006
+          ]
+        },
+        {
+          "layer": "D3",
+          "physical_depth_mm": 1.618999,
+          "required_window_mm": [
+            0.544,
+            0.574
+          ],
+          "model_delay_extreme_mm": [
+            0.546999,
+            0.570999
+          ],
+          "inside_protection_band": true,
+          "inside_certified_fit_band": true,
+          "window_margin_mm": [
+            0.002998999999999974,
+            0.0030009999999999204
+          ]
+        }
+      ]
+    }
+  },
+  "thin": {
+    "T1": {
+      "calibrated_linear_return": 0.6829409881643432,
+      "conservative_lower_bound": 0.662941,
+      "conservative_upper_bound": 0.702941,
+      "relative_loss_dB": 1.656168213870183,
+      "lower_bound_meets_0.32": true
+    },
+    "T2": {
+      "calibrated_linear_return": 0.368873642012312,
+      "conservative_lower_bound": 0.348874,
+      "conservative_upper_bound": 0.388874,
+      "relative_loss_dB": 4.331223763198933,
+      "lower_bound_meets_0.32": true
+    },
+    "both_covers_usable": true
+  },
+  "deep": {
+    "physical_depths_mm": {
+      "D1": 1.267003,
+      "D2": 1.450998,
+      "D3": 1.618999
+    },
+    "depth_error_mm": 0.004,
+    "endpoint_depth_span_mm": 0.351996,
+    "endpoint_span_above_0.30": true,
+    "calibrated_returns": {
+      "D1": 0.7427082923244369,
+      "D2": 0.3815562691146519,
+      "D3": 0.14458995065113422
+    },
+    "dB_window_per_point": {
+      "D1": [
+        1.1764,
+        1.4104
+      ],
+      "D2": [
+        3.9625,
+        4.4182
+      ],
+      "D3": [
+        7.836,
+        9.0452
+      ]
+    },
+    "nominal_equal_weight_OLS_slope_dB_per_mm": 20.1193,
+    "nominal_OLS_intercept_dB": -24.4608,
+    "engine_soft_L1_slope_dB_per_delay_mm": 20.155808706653705,
+    "certified_slope_envelope_dB_per_mm": [
+      18.1854,
+      22.2797
+    ],
+    "sorting_threshold_dB_per_mm": 12.0,
+    "trend_certified_above_threshold": true,
+    "vertex_fits": [
+      {
+        "return_budget_vertex": [
+          0,
+          0,
+          0
+        ],
+        "dB_used": [
+          1.1764,
+          3.9625,
+          7.836
+        ],
+        "slope_dB_per_mm": 18.8596
+      },
+      {
+        "return_budget_vertex": [
+          0,
+          0,
+          1
+        ],
+        "dB_used": [
+          1.1764,
+          3.9625,
+          9.0452
+        ],
+        "slope_dB_per_mm": 22.2405
+      },
+      {
+        "return_budget_vertex": [
+          0,
+          1,
+          0
+        ],
+        "dB_used": [
+          1.1764,
+          4.4182,
+          7.836
+        ],
+        "slope_dB_per_mm": 18.8988
+      },
+      {
+        "return_budget_vertex": [
+          0,
+          1,
+          1
+        ],
+        "dB_used": [
+          1.1764,
+          4.4182,
+          9.0452
+        ],
+        "slope_dB_per_mm": 22.2797
+      },
+      {
+        "return_budget_vertex": [
+          1,
+          0,
+          0
+        ],
+        "dB_used": [
+          1.4104,
+          3.9625,
+          7.836
+        ],
+        "slope_dB_per_mm": 18.1854
+      },
+      {
+        "return_budget_vertex": [
+          1,
+          0,
+          1
+        ],
+        "dB_used": [
+          1.4104,
+          3.9625,
+          9.0452
+        ],
+        "slope_dB_per_mm": 21.5663
+      },
+      {
+        "return_budget_vertex": [
+          1,
+          1,
+          0
+        ],
+        "dB_used": [
+          1.4104,
+          4.4182,
+          7.836
+        ],
+        "slope_dB_per_mm": 18.2246
+      },
+      {
+        "return_budget_vertex": [
+          1,
+          1,
+          1
+        ],
+        "dB_used": [
+          1.4104,
+          4.4182,
+          9.0452
+        ],
+        "slope_dB_per_mm": 21.6055
+      }
+    ]
+  }
+}

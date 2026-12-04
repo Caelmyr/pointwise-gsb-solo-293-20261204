@@ -1,0 +1,60 @@
+{
+ "independently_positioned_point_reflectors": [
+  {
+   "original_Aline_station": 0,
+   "measured_physical_mirror_id": "psf-00",
+   "true_one_way_optical_delay_mm": 0.176,
+   "independent_axial_stage_reference": "inert-mirror-stage-00",
+   "original_mirror_role": "fit",
+   "known_linear_reflected_intensity": 0.9
+  },
+  {
+   "original_Aline_station": 1,
+   "measured_physical_mirror_id": "psf-01",
+   "true_one_way_optical_delay_mm": 0.254,
+   "independent_axial_stage_reference": "inert-mirror-stage-01",
+   "original_mirror_role": "fit",
+   "known_linear_reflected_intensity": 0.9
+  },
+  {
+   "original_Aline_station": 2,
+   "measured_physical_mirror_id": "psf-02",
+   "true_one_way_optical_delay_mm": 0.381,
+   "independent_axial_stage_reference": "inert-mirror-stage-02",
+   "original_mirror_role": "held",
+   "known_linear_reflected_intensity": 0.9
+  },
+  {
+   "original_Aline_station": 3,
+   "measured_physical_mirror_id": "psf-03",
+   "true_one_way_optical_delay_mm": 0.484,
+   "independent_axial_stage_reference": "inert-mirror-stage-03",
+   "original_mirror_role": "fit",
+   "known_linear_reflected_intensity": 0.9
+  },
+  {
+   "original_Aline_station": 4,
+   "measured_physical_mirror_id": "psf-04",
+   "true_one_way_optical_delay_mm": 0.543,
+   "independent_axial_stage_reference": "inert-mirror-stage-04",
+   "original_mirror_role": "held",
+   "known_linear_reflected_intensity": 0.9
+  },
+  {
+   "original_Aline_station": 5,
+   "measured_physical_mirror_id": "psf-05",
+   "true_one_way_optical_delay_mm": 0.662,
+   "independent_axial_stage_reference": "inert-mirror-stage-05",
+   "original_mirror_role": "fit",
+   "known_linear_reflected_intensity": 0.9
+  },
+  {
+   "original_Aline_station": 6,
+   "measured_physical_mirror_id": "psf-06",
+   "true_one_way_optical_delay_mm": 0.738,
+   "independent_axial_stage_reference": "inert-mirror-stage-06",
+   "original_mirror_role": "read",
+   "known_linear_reflected_intensity": 0.9
+  }
+ ]
+}

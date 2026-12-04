@@ -1,0 +1,24 @@
+{
+ "retained_native_camera_repeated_illuminations": [
+  {
+   "original_physical_detector_file": "calibration/independent-lamp-repeat-0.png",
+   "original_independent_photometer_clock_ms": 4600.0,
+   "independently_measured_photon_source_fraction": 0.23
+  },
+  {
+   "original_physical_detector_file": "calibration/independent-lamp-repeat-1.png",
+   "original_independent_photometer_clock_ms": 4835.0,
+   "independently_measured_photon_source_fraction": 0.34
+  },
+  {
+   "original_physical_detector_file": "calibration/independent-lamp-repeat-2.png",
+   "original_independent_photometer_clock_ms": 5070.0,
+   "independently_measured_photon_source_fraction": 0.28
+  },
+  {
+   "original_physical_detector_file": "calibration/independent-lamp-repeat-3.png",
+   "original_independent_photometer_clock_ms": 5305.0,
+   "independently_measured_photon_source_fraction": 0.302
+  }
+ ]
+}

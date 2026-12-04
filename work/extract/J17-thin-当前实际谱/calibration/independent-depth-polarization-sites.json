@@ -1,0 +1,76 @@
+{
+ "native_polarization_probe_sites": [
+  {
+   "inert_site_id": "pol-A22-0",
+   "original_Aline_station": 22,
+   "independent_selected_depth_window_mm": [
+    0.17288,
+    0.22088
+   ],
+   "independent_true_stokes_azimuth_degrees": 24.12
+  },
+  {
+   "inert_site_id": "pol-A22-1",
+   "original_Aline_station": 22,
+   "independent_selected_depth_window_mm": [
+    0.58466,
+    0.63266
+   ],
+   "independent_true_stokes_azimuth_degrees": 59.04
+  },
+  {
+   "inert_site_id": "pol-A25-0",
+   "original_Aline_station": 25,
+   "independent_selected_depth_window_mm": [
+    0.17300000000000001,
+    0.221
+   ],
+   "independent_true_stokes_azimuth_degrees": 25.5
+  },
+  {
+   "inert_site_id": "pol-A25-1",
+   "original_Aline_station": 25,
+   "independent_selected_depth_window_mm": [
+    0.58475,
+    0.63275
+   ],
+   "independent_true_stokes_azimuth_degrees": 60.0
+  },
+  {
+   "inert_site_id": "pol-A27-0",
+   "original_Aline_station": 27,
+   "independent_selected_depth_window_mm": [
+    0.17308,
+    0.22108
+   ],
+   "independent_true_stokes_azimuth_degrees": 26.42
+  },
+  {
+   "inert_site_id": "pol-A27-1",
+   "original_Aline_station": 27,
+   "independent_selected_depth_window_mm": [
+    0.5848099999999999,
+    0.63281
+   ],
+   "independent_true_stokes_azimuth_degrees": 60.64
+  },
+  {
+   "inert_site_id": "pol-A30-0",
+   "original_Aline_station": 30,
+   "independent_selected_depth_window_mm": [
+    0.17320000000000002,
+    0.2212
+   ],
+   "independent_true_stokes_azimuth_degrees": 27.8
+  },
+  {
+   "inert_site_id": "pol-A30-1",
+   "original_Aline_station": 30,
+   "independent_selected_depth_window_mm": [
+    0.5849,
+    0.6329
+   ],
+   "independent_true_stokes_azimuth_degrees": 61.6
+  }
+ ]
+}

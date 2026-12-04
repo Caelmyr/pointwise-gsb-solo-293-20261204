@@ -1,0 +1,54 @@
+{
+ "native_reflectance_window_observations": [
+  {
+   "original_camera_Aline": 16,
+   "recorded_optical_delay_window_mm": [
+    0.216,
+    0.254
+   ],
+   "observed_material_reference_id": "pressed-inert-transmission-block-16",
+   "independent_reference_linear_reflectance": 0.73,
+   "lens_and_reference_cohort": "same-polycarbonate-reference"
+  },
+  {
+   "original_camera_Aline": 17,
+   "recorded_optical_delay_window_mm": [
+    0.31,
+    0.34800000000000003
+   ],
+   "observed_material_reference_id": "pressed-inert-transmission-block-17",
+   "independent_reference_linear_reflectance": 0.73,
+   "lens_and_reference_cohort": "same-polycarbonate-reference"
+  },
+  {
+   "original_camera_Aline": 18,
+   "recorded_optical_delay_window_mm": [
+    0.42,
+    0.458
+   ],
+   "observed_material_reference_id": "pressed-inert-transmission-block-18",
+   "independent_reference_linear_reflectance": 0.73,
+   "lens_and_reference_cohort": "same-polycarbonate-reference"
+  },
+  {
+   "original_camera_Aline": 19,
+   "recorded_optical_delay_window_mm": [
+    0.5,
+    0.538
+   ],
+   "observed_material_reference_id": "pressed-inert-transmission-block-19",
+   "independent_reference_linear_reflectance": 0.73,
+   "lens_and_reference_cohort": "same-polycarbonate-reference"
+  },
+  {
+   "original_camera_Aline": 20,
+   "recorded_optical_delay_window_mm": [
+    0.603,
+    0.641
+   ],
+   "observed_material_reference_id": "pressed-inert-transmission-block-20",
+   "independent_reference_linear_reflectance": 0.73,
+   "lens_and_reference_cohort": "same-polycarbonate-reference"
+  }
+ ]
+}

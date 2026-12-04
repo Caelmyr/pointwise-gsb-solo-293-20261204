@@ -1,0 +1,24 @@
+{
+  "native_reflectance_window_observations": [
+    {
+      "original_camera_Aline": 44,
+      "recorded_optical_delay_window_mm": [
+        0.199,
+        0.22900000000000004
+      ],
+      "observed_material_reference_id": "J17-T1",
+      "independent_reference_linear_reflectance": 0.73,
+      "lens_and_reference_cohort": "thin"
+    },
+    {
+      "original_camera_Aline": 45,
+      "recorded_optical_delay_window_mm": [
+        0.603,
+        0.633
+      ],
+      "observed_material_reference_id": "J17-T2",
+      "independent_reference_linear_reflectance": 0.73,
+      "lens_and_reference_cohort": "thin"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+ "optically_distinct_native_detector_channels": {
+  "horizontal": {
+   "original_real_camera": "polarization/horizontal-original-real.png",
+   "original_quadrature_camera": "polarization/horizontal-original-quadrature.png",
+   "independent_calibrated_linear_gain": 0.83,
+   "measured_independent_analyzer_extinction_power_fraction": 0.006,
+   "physically_verified_original_analyzer_degrees": 0.22
+  },
+  "vertical": {
+   "original_real_camera": "polarization/vertical-original-real.png",
+   "original_quadrature_camera": "polarization/vertical-original-quadrature.png",
+   "independent_calibrated_linear_gain": 0.75,
+   "measured_independent_analyzer_extinction_power_fraction": 0.009,
+   "physically_verified_original_analyzer_degrees": 89.62
+  }
+ },
+ "original_analyzer_relative_phase_rad": 0.24
+}

@@ -1,0 +1,39 @@
+{
+  "format": "coherecross-current-absolute-optical-energy-balance-v1",
+  "synthetic": true,
+  "adopted_held_camera_sha256": "4367953ef067dca47f46f63ba184fb3f56b8097492c6ad347ec40ad68828cef9",
+  "reference_same_fixture_calibration_sha256": "e43de94269e22fd23b35b2dbc86e981b628d5f4ce30f73be05196e1af92abfe3",
+  "actual_native_transfer_receiver_branch": "thin",
+  "surface_reference_station": 44,
+  "native_optical_correction_reference": "J17 optical bench",
+  "calibration_dark_and_full_inclusive_native_xyxy": {
+    "dark": [
+      0,
+      0,
+      2,
+      1
+    ],
+    "full": [
+      5,
+      0,
+      7,
+      1
+    ]
+  },
+  "relative_calibrated_per_channel_absolute_error": 0.0025,
+  "max_scatter_fraction": 0.18,
+  "max_absorbed_fraction": 0.24,
+  "original_inventory": {
+    "I-native.png": "bf2ab733c4c981b5c790135ab99c44ece82f5830aa4e8f6b267d2bdd28686252",
+    "I-support.png": "c7ee38f94c48ced44823ae10b8394951503422b2aae27d63f49de7381833bf40",
+    "D-native.png": "5e09d04de4f01953a1e45fed60c13d55c897b8ee50d145f671e5116e50a7309b",
+    "D-support.png": "c7ee38f94c48ced44823ae10b8394951503422b2aae27d63f49de7381833bf40",
+    "S-native.png": "d5cd15e1fe0011b24d7329768b3120dbe458b5089edaaa07cd589454d299ae19",
+    "S-support.png": "5a54dfae5a70f7487e88d63e4d2b88fca48cef697b51501c6c66df8f2980e096",
+    "U-native.png": "6f39943d600c387c57d05edb99886c605f8a12e6ef5956228611d483036ec302",
+    "U-support.png": "c7ee38f94c48ced44823ae10b8394951503422b2aae27d63f49de7381833bf40",
+    "B-native.png": "69b61c68a86173c073ba239ed9ecca4964d599c8299c60d007b6698389714cc3",
+    "B-support.png": "c7ee38f94c48ced44823ae10b8394951503422b2aae27d63f49de7381833bf40",
+    "marked-window.png": "4d60645c2cd7c6189bdf7ed945f549a7a4f16254373f712dad598afc010cbd0f"
+  }
+}

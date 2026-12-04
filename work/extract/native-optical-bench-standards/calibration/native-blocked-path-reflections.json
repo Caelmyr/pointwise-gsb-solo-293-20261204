@@ -1,0 +1,34 @@
+{
+ "native_reference_path_blocked_originals": [
+  {
+   "original_independent_blocked_path_capture_id": "blocked-run-00",
+   "independent_dark_material_chamber_identity": "closed-inert-reference-201",
+   "original_reference_path_setup_identity": "common-passive-sample-path",
+   "original_native_probe_identity": "bench-camera-detector",
+   "original_reference_capture_clock_ms": 830,
+   "native_real_blocked_spectrum": "blocked/br00-real.png",
+   "native_quadrature_blocked_spectrum": "blocked/br00-quad.png",
+   "measured_native_blocked_optical_camera_coverage": "blocked/br00-mask.png"
+  },
+  {
+   "original_independent_blocked_path_capture_id": "blocked-run-01",
+   "independent_dark_material_chamber_identity": "closed-inert-reference-201",
+   "original_reference_path_setup_identity": "common-passive-sample-path",
+   "original_native_probe_identity": "bench-camera-detector",
+   "original_reference_capture_clock_ms": 860,
+   "native_real_blocked_spectrum": "blocked/br01-real.png",
+   "native_quadrature_blocked_spectrum": "blocked/br01-quad.png",
+   "measured_native_blocked_optical_camera_coverage": "blocked/br01-mask.png"
+  },
+  {
+   "original_independent_blocked_path_capture_id": "blocked-run-02",
+   "independent_dark_material_chamber_identity": "closed-inert-reference-201",
+   "original_reference_path_setup_identity": "common-passive-sample-path",
+   "original_native_probe_identity": "bench-camera-detector",
+   "original_reference_capture_clock_ms": 890,
+   "native_real_blocked_spectrum": "blocked/br02-real.png",
+   "native_quadrature_blocked_spectrum": "blocked/br02-quad.png",
+   "measured_native_blocked_optical_camera_coverage": "blocked/br02-mask.png"
+  }
+ ]
+}

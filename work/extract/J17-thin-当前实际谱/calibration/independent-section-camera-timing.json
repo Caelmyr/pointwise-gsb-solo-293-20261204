@@ -1,0 +1,56 @@
+{
+ "stage_encoder_camera_calibration": {
+  "original_camera_encoder_monitor_member": "calibration/original-physical-encoder-camera.png",
+  "independently_calibrated_stage_scale_mm_per_column": 0.002,
+  "independently_measured_native_encoder_stage_zero_mm": 0.003,
+  "independent_original_clock_zero_ms": 9100.0,
+  "actual_monitor_recording_ms_per_raw_column": 0.43
+ },
+ "actual_camera_line_readouts": [
+  {
+   "actual_camera_exposure_key": "camera-stage-exposure-21",
+   "original_optical_Aline_station": 21,
+   "original_sensor_reported_exposure_clock_ms": 9105.16,
+   "original_independent_encoder_camera_column": 14,
+   "native_independent_encoder_monitor_exposure_row": 1,
+   "original_clock_monitor_time_column": 12,
+   "purpose": "fit"
+  },
+  {
+   "actual_camera_exposure_key": "camera-stage-exposure-22",
+   "original_optical_Aline_station": 22,
+   "original_sensor_reported_exposure_clock_ms": 9111.61,
+   "original_independent_encoder_camera_column": 20,
+   "native_independent_encoder_monitor_exposure_row": 2,
+   "original_clock_monitor_time_column": 27,
+   "purpose": "fit"
+  },
+  {
+   "actual_camera_exposure_key": "camera-stage-exposure-23",
+   "original_optical_Aline_station": 23,
+   "original_sensor_reported_exposure_clock_ms": 9116.77,
+   "original_independent_encoder_camera_column": 26,
+   "native_independent_encoder_monitor_exposure_row": 3,
+   "original_clock_monitor_time_column": 39,
+   "purpose": "held"
+  },
+  {
+   "actual_camera_exposure_key": "camera-stage-exposure-24",
+   "original_optical_Aline_station": 24,
+   "original_sensor_reported_exposure_clock_ms": 9123.65,
+   "original_independent_encoder_camera_column": 32,
+   "native_independent_encoder_monitor_exposure_row": 4,
+   "original_clock_monitor_time_column": 55,
+   "purpose": "fit"
+  },
+  {
+   "actual_camera_exposure_key": "camera-stage-exposure-25",
+   "original_optical_Aline_station": 25,
+   "original_sensor_reported_exposure_clock_ms": 9127.95,
+   "original_independent_encoder_camera_column": 38,
+   "native_independent_encoder_monitor_exposure_row": 5,
+   "original_clock_monitor_time_column": 65,
+   "purpose": "held"
+  }
+ ]
+}

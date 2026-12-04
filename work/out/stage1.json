@@ -1,0 +1,427 @@
+{
+  "archives": {
+    "thin": {
+      "key": "cc-4367953ef067dca47f46f63b",
+      "sha256": "4367953ef067dca47f46f63ba184fb3f56b8097492c6ad347ec40ad68828cef9",
+      "title": "J17 actual independently phased camera, thin measured shift",
+      "height": 49,
+      "width": 768,
+      "recorded_offset_mm": -0.08,
+      "mirror_card_sha256": "929f3f55f86c4027d1239f3855842d7c2a201a4ee7a2712062e122c4f8f53bc3",
+      "wavenumber_card_sha256": "cb0e182f0dfbc97190beac8266d2ce8c186c2e6ff71bebef4018f033b1376d0e"
+    },
+    "deep": {
+      "key": "cc-0e07c58832c938ae66f101ad",
+      "sha256": "0e07c58832c938ae66f101ad74346e3872aee9448068ecce76961d5aaa668bda",
+      "title": "J17 actual independently phased camera, deep measured shift",
+      "height": 49,
+      "width": 768,
+      "recorded_offset_mm": 1.06,
+      "mirror_card_sha256": "929f3f55f86c4027d1239f3855842d7c2a201a4ee7a2712062e122c4f8f53bc3",
+      "wavenumber_card_sha256": "cb0e182f0dfbc97190beac8266d2ce8c186c2e6ff71bebef4018f033b1376d0e"
+    },
+    "bench": {
+      "key": "cc-e43de94269e22fd23b35b2db",
+      "sha256": "e43de94269e22fd23b35b2dbc86e981b628d5f4ce30f73be05196e1af92abfe3",
+      "title": "Independent detector and depth standards",
+      "height": 44,
+      "width": 768,
+      "recorded_offset_mm": null,
+      "mirror_card_sha256": "929f3f55f86c4027d1239f3855842d7c2a201a4ee7a2712062e122c4f8f53bc3",
+      "wavenumber_card_sha256": "cb0e182f0dfbc97190beac8266d2ce8c186c2e6ff71bebef4018f033b1376d0e"
+    }
+  },
+  "sensitivity": {
+    "thin": {
+      "mirror_position_file_sha256": "929f3f55f86c4027d1239f3855842d7c2a201a4ee7a2712062e122c4f8f53bc3",
+      "fitted_support_mm": [
+        0.176,
+        0.662
+      ],
+      "held_limit_dB": 1.15,
+      "mirrors": [
+        {
+          "station": 0,
+          "id": "psf-00",
+          "role": "fit",
+          "known_delay_mm": 0.176,
+          "validation": "observed",
+          "measured_center_mm": 0.17599992585137902,
+          "amplitude": 0.1741418278769773,
+          "snr": 1297.4083852251927,
+          "inside_fit_band": true,
+          "residual_dB": 0.0013461039385757744,
+          "accepted": true
+        },
+        {
+          "station": 1,
+          "id": "psf-01",
+          "role": "fit",
+          "known_delay_mm": 0.254,
+          "validation": "observed",
+          "measured_center_mm": 0.25400077549884853,
+          "amplitude": 0.15622027623008652,
+          "snr": 492.116005200077,
+          "inside_fit_band": true,
+          "residual_dB": -0.002147231385263098,
+          "accepted": true
+        },
+        {
+          "station": 2,
+          "id": "psf-02",
+          "role": "held",
+          "known_delay_mm": 0.381,
+          "validation": "observed",
+          "measured_center_mm": 0.38100143125331754,
+          "amplitude": 0.12489152496001876,
+          "snr": 1072.3664662506555,
+          "inside_fit_band": true,
+          "residual_dB": -0.03825149038057999,
+          "accepted": true
+        },
+        {
+          "station": 3,
+          "id": "psf-03",
+          "role": "fit",
+          "known_delay_mm": 0.484,
+          "validation": "observed",
+          "measured_center_mm": 0.48400480356572384,
+          "amplitude": 0.10092202446028352,
+          "snr": 253.50084335628446,
+          "inside_fit_band": true,
+          "residual_dB": 0.001966720189367581,
+          "accepted": true
+        },
+        {
+          "station": 4,
+          "id": "psf-04",
+          "role": "held",
+          "known_delay_mm": 0.543,
+          "validation": "observed",
+          "measured_center_mm": 0.5430052108669643,
+          "amplitude": 0.08755753651597313,
+          "snr": 245.46016815397226,
+          "inside_fit_band": true,
+          "residual_dB": -0.00991166439527871,
+          "accepted": true
+        },
+        {
+          "station": 5,
+          "id": "psf-05",
+          "role": "fit",
+          "known_delay_mm": 0.662,
+          "validation": "observed",
+          "measured_center_mm": 0.6620027562898224,
+          "amplitude": 0.06370403086394942,
+          "snr": 401.3541175607045,
+          "inside_fit_band": true,
+          "residual_dB": -0.0004452901978863752,
+          "accepted": true
+        },
+        {
+          "station": 6,
+          "id": "psf-06",
+          "role": "read",
+          "known_delay_mm": 0.738,
+          "validation": "observed",
+          "measured_center_mm": 0.7380048691230531,
+          "amplitude": 0.05167812657350267,
+          "snr": 724.8776071746913,
+          "inside_fit_band": false,
+          "residual_dB": null,
+          "accepted": false
+        }
+      ]
+    },
+    "deep": {
+      "mirror_position_file_sha256": "929f3f55f86c4027d1239f3855842d7c2a201a4ee7a2712062e122c4f8f53bc3",
+      "fitted_support_mm": [
+        0.176,
+        0.662
+      ],
+      "held_limit_dB": 1.15,
+      "mirrors": [
+        {
+          "station": 0,
+          "id": "psf-00",
+          "role": "fit",
+          "known_delay_mm": 0.176,
+          "validation": "observed",
+          "measured_center_mm": 0.17599992585137902,
+          "amplitude": 0.1741418278769773,
+          "snr": 1297.4083852251927,
+          "inside_fit_band": true,
+          "residual_dB": 0.0013461039385757744,
+          "accepted": true
+        },
+        {
+          "station": 1,
+          "id": "psf-01",
+          "role": "fit",
+          "known_delay_mm": 0.254,
+          "validation": "observed",
+          "measured_center_mm": 0.25400077549884853,
+          "amplitude": 0.15622027623008652,
+          "snr": 492.116005200077,
+          "inside_fit_band": true,
+          "residual_dB": -0.002147231385263098,
+          "accepted": true
+        },
+        {
+          "station": 2,
+          "id": "psf-02",
+          "role": "held",
+          "known_delay_mm": 0.381,
+          "validation": "observed",
+          "measured_center_mm": 0.38100143125331754,
+          "amplitude": 0.12489152496001876,
+          "snr": 1072.3664662506555,
+          "inside_fit_band": true,
+          "residual_dB": -0.03825149038057999,
+          "accepted": true
+        },
+        {
+          "station": 3,
+          "id": "psf-03",
+          "role": "fit",
+          "known_delay_mm": 0.484,
+          "validation": "observed",
+          "measured_center_mm": 0.48400480356572384,
+          "amplitude": 0.10092202446028352,
+          "snr": 253.50084335628446,
+          "inside_fit_band": true,
+          "residual_dB": 0.001966720189367581,
+          "accepted": true
+        },
+        {
+          "station": 4,
+          "id": "psf-04",
+          "role": "held",
+          "known_delay_mm": 0.543,
+          "validation": "observed",
+          "measured_center_mm": 0.5430052108669643,
+          "amplitude": 0.08755753651597313,
+          "snr": 245.46016815397226,
+          "inside_fit_band": true,
+          "residual_dB": -0.00991166439527871,
+          "accepted": true
+        },
+        {
+          "station": 5,
+          "id": "psf-05",
+          "role": "fit",
+          "known_delay_mm": 0.662,
+          "validation": "observed",
+          "measured_center_mm": 0.6620027562898224,
+          "amplitude": 0.06370403086394942,
+          "snr": 401.3541175607045,
+          "inside_fit_band": true,
+          "residual_dB": -0.0004452901978863752,
+          "accepted": true
+        },
+        {
+          "station": 6,
+          "id": "psf-06",
+          "role": "read",
+          "known_delay_mm": 0.738,
+          "validation": "observed",
+          "measured_center_mm": 0.7380048691230531,
+          "amplitude": 0.05167812657350267,
+          "snr": 724.8776071746913,
+          "inside_fit_band": false,
+          "residual_dB": null,
+          "accepted": false
+        }
+      ]
+    },
+    "bench": {
+      "mirror_position_file_sha256": "929f3f55f86c4027d1239f3855842d7c2a201a4ee7a2712062e122c4f8f53bc3",
+      "fitted_support_mm": [
+        0.176,
+        0.662
+      ],
+      "held_limit_dB": 1.15,
+      "mirrors": [
+        {
+          "station": 0,
+          "id": "psf-00",
+          "role": "fit",
+          "known_delay_mm": 0.176,
+          "validation": "observed",
+          "measured_center_mm": 0.17599992585137902,
+          "amplitude": 0.1741418278769773,
+          "snr": 1297.4083852251927,
+          "inside_fit_band": true,
+          "residual_dB": 0.0013461039385757744,
+          "accepted": true
+        },
+        {
+          "station": 1,
+          "id": "psf-01",
+          "role": "fit",
+          "known_delay_mm": 0.254,
+          "validation": "observed",
+          "measured_center_mm": 0.25400077549884853,
+          "amplitude": 0.15622027623008652,
+          "snr": 492.116005200077,
+          "inside_fit_band": true,
+          "residual_dB": -0.002147231385263098,
+          "accepted": true
+        },
+        {
+          "station": 2,
+          "id": "psf-02",
+          "role": "held",
+          "known_delay_mm": 0.381,
+          "validation": "observed",
+          "measured_center_mm": 0.38100143125331754,
+          "amplitude": 0.12489152496001876,
+          "snr": 1072.3664662506555,
+          "inside_fit_band": true,
+          "residual_dB": -0.03825149038057999,
+          "accepted": true
+        },
+        {
+          "station": 3,
+          "id": "psf-03",
+          "role": "fit",
+          "known_delay_mm": 0.484,
+          "validation": "observed",
+          "measured_center_mm": 0.48400480356572384,
+          "amplitude": 0.10092202446028352,
+          "snr": 253.50084335628446,
+          "inside_fit_band": true,
+          "residual_dB": 0.001966720189367581,
+          "accepted": true
+        },
+        {
+          "station": 4,
+          "id": "psf-04",
+          "role": "held",
+          "known_delay_mm": 0.543,
+          "validation": "observed",
+          "measured_center_mm": 0.5430052108669643,
+          "amplitude": 0.08755753651597313,
+          "snr": 245.46016815397226,
+          "inside_fit_band": true,
+          "residual_dB": -0.00991166439527871,
+          "accepted": true
+        },
+        {
+          "station": 5,
+          "id": "psf-05",
+          "role": "fit",
+          "known_delay_mm": 0.662,
+          "validation": "observed",
+          "measured_center_mm": 0.6620027562898224,
+          "amplitude": 0.06370403086394942,
+          "snr": 401.3541175607045,
+          "inside_fit_band": true,
+          "residual_dB": -0.0004452901978863752,
+          "accepted": true
+        },
+        {
+          "station": 6,
+          "id": "psf-06",
+          "role": "read",
+          "known_delay_mm": 0.738,
+          "validation": "observed",
+          "measured_center_mm": 0.7380048691230531,
+          "amplitude": 0.05167812657350267,
+          "snr": 724.8776071746913,
+          "inside_fit_band": false,
+          "residual_dB": null,
+          "accepted": false
+        }
+      ]
+    }
+  },
+  "reflectance": {
+    "thin": {
+      "attenuation_card_sha256": "20bf3885277fe02651926c951205be987d1648ebe88c1074b8a868ace08c6d09",
+      "mirror_reference_sha256": "929f3f55f86c4027d1239f3855842d7c2a201a4ee7a2712062e122c4f8f53bc3",
+      "observed_count": 2,
+      "rows": [
+        {
+          "site": "J17-T1",
+          "Aline": 44,
+          "status": "observed",
+          "measured_delay_mm": 0.21400044187533868,
+          "amplitude": 0.12324676610477792,
+          "sensitivity_at_depth": 0.1745510691192286,
+          "linear_return_relative": 0.6829409881643432,
+          "loss_dB": 1.656168213870183
+        },
+        {
+          "site": "J17-T2",
+          "Aline": 45,
+          "status": "observed",
+          "measured_delay_mm": 0.6180030737826984,
+          "amplitude": 0.03942815554461057,
+          "sensitivity_at_depth": 0.07598121242733036,
+          "linear_return_relative": 0.368873642012312,
+          "loss_dB": 4.331223763198933
+        }
+      ]
+    },
+    "deep": {
+      "attenuation_card_sha256": "a36cc1db1be04ce6001b2e60f224acdd03e685634f4a5efa3871848ac1038569",
+      "mirror_reference_sha256": "929f3f55f86c4027d1239f3855842d7c2a201a4ee7a2712062e122c4f8f53bc3",
+      "observed_count": 3,
+      "rows": [
+        {
+          "site": "J17-D1",
+          "Aline": 46,
+          "status": "observed",
+          "measured_delay_mm": 0.20699996399296683,
+          "amplitude": 0.12976709169413142,
+          "sensitivity_at_depth": 0.1762357475247945,
+          "linear_return_relative": 0.7427082923244369,
+          "loss_dB": 1.291817271674229
+        },
+        {
+          "site": "J17-D2",
+          "Aline": 47,
+          "status": "observed",
+          "measured_delay_mm": 0.3910021123006516,
+          "amplitude": 0.06843180487901848,
+          "sensitivity_at_depth": 0.12966335891265335,
+          "linear_return_relative": 0.3815562691146519,
+          "loss_dB": 4.184414064273582
+        },
+        {
+          "site": "J17-D3",
+          "Aline": 48,
+          "status": "observed",
+          "measured_delay_mm": 0.5590036040555083,
+          "amplitude": 0.02883732744404571,
+          "sensitivity_at_depth": 0.08876147775310307,
+          "linear_return_relative": 0.14458995065113422,
+          "loss_dB": 8.398618905022277
+        }
+      ]
+    }
+  },
+  "attenuation_trend": {
+    "deep": {
+      "independent_attenuation_observation_sha256": "a36cc1db1be04ce6001b2e60f224acdd03e685634f4a5efa3871848ac1038569",
+      "optical_material_length_conversion_group_index_from_original": null,
+      "native_laminate_attenuation_depth_models": [
+        {
+          "optical_material_calibration_cohort": "deep",
+          "retained_independent_attenuation_sites": 3,
+          "measured_attenuation_dB_per_delay_mm": 20.155808706653705,
+          "observed_mean_delay_mm": 0.38566856011637557,
+          "actual_attenuation_at_mean_delay_dB": 4.798976371749488,
+          "measured_original_fit_error_RMS_dB": 0.42483120392190454,
+          "measured_roundtrip_loss_dB_per_mm_material": null,
+          "actual_native_depth_range_mm": [
+            0.20699996399296683,
+            0.5590036040555083
+          ],
+          "cohort_support": "observed"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,216 @@
+{
+  "format": "coherescan-sd-oct-v1",
+  "title": "J17 actual independently phased camera, thin measured shift",
+  "software_simulated_original": true,
+  "original_capture_project": "CoherenceCross synthetic passive-optics tabletop model",
+  "camera_dark_fraction": 0.041804366669961776,
+  "calibrated_optical_stage_mm_per_scan_line": 0.04,
+  "verified_real_quadrature_optical_baseline": 0.375,
+  "inventoried_actual_file_sha256": {
+    "spectrometer/native-scan-real.png": "4690d3631128b4edb9ab7ed763df2e54da8d664c0b91d3fcc6d2ed092fc87ea2",
+    "spectrometer/native-scan-quadrature.png": "462e694d953b1d9d39e05441c590c1db61585d955d5dfbb8d6d5b182322fc2f0",
+    "spectrometer/detector-independent-coverage.png": "fcca109e258843bb0196a809db7b554919055d30f834e2c385c8effaa6632c53",
+    "calibration/original-wavenumber-sampling.json": "cb0e182f0dfbc97190beac8266d2ce8c186c2e6ff71bebef4018f033b1376d0e",
+    "calibration/independent-axial-standard-positions.json": "929f3f55f86c4027d1239f3855842d7c2a201a4ee7a2712062e122c4f8f53bc3",
+    "calibration/independent-complex-phase-mirrors.json": "97560b2113e2d83b424e9d1329dad4b41875c613cb6bcc96cc70c02cc63d546c",
+    "calibration/native-quadrature-arm-reference.json": "223cd940a68f7489ada6156822590bfc4810a1fff1fdde7c40d9bfb51d6a43f4",
+    "calibration/independent-attenuation-reference.json": "20bf3885277fe02651926c951205be987d1648ebe88c1074b8a868ace08c6d09",
+    "calibration/actual-native-step-reference.json": "da79e507e3a96cbe27afdc36a66f7fb199ab6df076a9e953900401af7e178711",
+    "calibration/original-physical-encoder-camera.png": "6ba3102cbb79236fa6dbe932f4428ab987cb4b3a8215cb524b4aee6c22c7bd4e",
+    "calibration/independent-section-camera-timing.json": "e4f6029595431546b71e92ab274efc1906f498c1e54b2f39ac84494e3496ba3c",
+    "calibration/independent-chromatic-optical-material.json": "f76e72df1fc8140e86e26ee185a300cf0a8eccfb4b8114ef1c1332fe116dcabd",
+    "calibration/independent-passive-focus-sweep.json": "c65560647fe5ba721b57bca229970a26e5322cbea74b62db9edb4b6dec69647a",
+    "calibration/photon-transfer-case-00-A.png": "9aeba3db48c56b78c519ee5536fcf8bcd77cec2089ad870350454fbd71734b09",
+    "calibration/photon-transfer-case-00-B.png": "9e607856af4035077ac5e5a9ce43e068328850c3b97184c99bcee1f85d223ba0",
+    "calibration/photon-transfer-case-01-A.png": "5b1e2ec26e9c48ce125195d8ef1ca759169a3b3198270e63d19925ae43e3937c",
+    "calibration/photon-transfer-case-01-B.png": "8da7c45732b6240a10bc0b7adb8e900ff81e714d3da811f90acc946a1372179d",
+    "calibration/photon-transfer-case-02-A.png": "7a2922d6e9fcca625159a00a3e9a562364af89bcc6343988f97b2eb4f80e33af",
+    "calibration/photon-transfer-case-02-B.png": "144cb0b7e219c20e37e52e6d02e4cf2786a68fa4fd89bbf0fcba4e7d02f8da4c",
+    "calibration/photon-transfer-case-03-A.png": "c09af70e9ce235a618553b0cb5193464e6755ae1d2a24d817e640cb3915c2ff0",
+    "calibration/photon-transfer-case-03-B.png": "7e5488cbc5b12b5a62358ed8de3109ba651b21256cdffb5cca2c3dcd2856888d",
+    "calibration/photon-transfer-case-04-A.png": "12df8012daf83729f7986cb3418caf504c38174e23454e52a01d8dd640bd8779",
+    "calibration/photon-transfer-case-04-B.png": "d44b147f777cfa97909bfadea3415389cbfd85a624940b804fc7bfe31efd41a9",
+    "calibration/photon-transfer-case-05-A.png": "dddfc77d23fca6aeff6a9f7350f5d92bf1c2b73139bfb7863fea9731510618a5",
+    "calibration/photon-transfer-case-05-B.png": "0009dcb5bb94035e7b7232416582ba9be8d80ea2884e156b7523f844229dc3b1",
+    "calibration/native-photon-transfer-pairs.json": "3c182fd367de53b49ddd84a2a04219c7c53bc13d3257383ae48d0fed1f4c3fcc",
+    "calibration/original-visible-front-ruler.png": "d90322f3ca03eb55862b623b3253d0de3e8a2240024076cae140ec9f13e8c6f0",
+    "calibration/native-stage-ruler-reference.json": "f54df5c5cdaa3af24d2cbee4ea0f44d6532975689a4b082bca5b899267932c1b",
+    "blocked/br00-real.png": "2b4adabe1d4790e2f94372a198fa034b8191abb4406d7fdb5b1031de163968f3",
+    "blocked/br00-quad.png": "da723ff0e70c94d674ac0ed284553caa0747efe7fd37bb64194d8f79e40b32f7",
+    "blocked/br00-mask.png": "70d93a3779527fc3b00e854539b75d417390ad0a755b80db2195c7dd0f400cbb",
+    "blocked/br01-real.png": "b86476ca5ba6c5f5142338419d95bada93ad43f11c7eca605f75b6052d0f76b2",
+    "blocked/br01-quad.png": "0d38401a3ba2256278f9d26b0dc0f7a58dbb0f2212649da5ce85f9f67bb6373e",
+    "blocked/br01-mask.png": "70d93a3779527fc3b00e854539b75d417390ad0a755b80db2195c7dd0f400cbb",
+    "blocked/br02-real.png": "606d91c499100d3d8a40363f810dee0dd962871fed253016d77003eb29fd8416",
+    "blocked/br02-quad.png": "e2b1809e7ef7bf9c4306cad21c7376cef870850872146b3527eb2ae1ad3638ed",
+    "blocked/br02-mask.png": "70d93a3779527fc3b00e854539b75d417390ad0a755b80db2195c7dd0f400cbb",
+    "calibration/native-blocked-path-reflections.json": "3349dc22ecd1b79deb8339b312179fd4d66faeac3a6121673ec472fb4ca144c5",
+    "calibration/detector-reference-00.png": "65dc3aca8b807c2ea29dc1156baeace1a94a4b2709a7737c4f256a06a73d30a7",
+    "calibration/detector-reference-01.png": "846152a80c83d13e046ad15740cfc9550de97d49318f840b33d10def745a81e3",
+    "calibration/detector-reference-02.png": "73bc79a3ed86fc934b204d4c056ba250beb0cc14845a47f16ba4bcf50f4a9c40",
+    "calibration/detector-reference-03.png": "2774e0c44d8d4323219ab828af93646c7a969f50ce676cdc217ee1290619f741",
+    "calibration/detector-reference-04.png": "fc7b3ffeba348e3e715d56f3286e47370cd77b5c1f4642bd3d9fad5978d4dd67",
+    "calibration/detector-reference-05.png": "5ee4068fa23b87788eb1c21e21ba79430c48cea7a1111e734facdeb299678185",
+    "calibration/independent-lamp-repeat-0.png": "816c36ee9100f31848b2b98b9abdaa69d69471c548327a63d5feabe8b9f2f4df",
+    "calibration/independent-lamp-repeat-1.png": "f82c0813ca05f097c0b08d4d6f10471a8ba274b3ba7a6d6117e8dcf22976c6b5",
+    "calibration/independent-lamp-repeat-2.png": "001511c4119a4b8bdd7a910cfda16472b58801afab0d3d373d321aa813069874",
+    "calibration/independent-lamp-repeat-3.png": "f31fb3d5d60582fb62f1fb77f62f967e924c0d6c8673694db069fcd7249f8ff5",
+    "calibration/native-flat-repetition.json": "4997be75ce30376e5f51a2bf6d007e25a6a754b5326053637a9f090bd42c672f",
+    "calibration/independent-reference-spectral-line-0.png": "b113659f3863390707f29b2ac61e54bd961f8313b094d5724e708a5b0d17baa8",
+    "calibration/independent-reference-spectral-line-1.png": "dbb43c8edb9158102ffe24774e3dad521724d468c68e8d32e8dcb51e5fb82d74",
+    "calibration/independent-reference-spectral-line-2.png": "0a6f7f7c93fa38d3d46d9f32d2ef1e2c0d280122ff54e0abf3ed8cc5bb345b16",
+    "calibration/independent-reference-spectral-line-3.png": "4ea5296441bd47bdad644c43aef5365d42438e3ff6d209527671f1be4c5566d3",
+    "calibration/independent-reference-spectral-line-4.png": "59b6ab14c6e2de9a241f608a2f617ced70ce458057b05a4411b4b803aed088e0",
+    "calibration/independent-reference-spectral-line-5.png": "863373550d7f83f37901e50b2600c46729e4181bdd777376fea70e45eeb3e8b7",
+    "calibration/independent-reference-spectral-line-6.png": "696b7408815eba6eb8a5129eaac466677d9cff643a6462e14d254aae4dbda1cd",
+    "calibration/independent-reference-spectral-line-7.png": "9b66415ca68113653590d75a8b72d66ddfce79f373ccf6bfb513354911d56c58",
+    "calibration/independent-phase-exposure-clock.png": "2500c2c2f0542e01f8968bfb3680b4f33dc927609825c91e6174d546e8a515cf",
+    "calibration/independent-phase-exposure-clock.json": "4cfb67aced714501701edbb6b5e7c6a5d4ce6ddbe9730eafd8e4bf38cfd04fb8",
+    "polarization/horizontal-original-real.png": "7444c4d946ee90cd77c31d2c12f668742d717004d053bb6bb15108332d5efb58",
+    "polarization/horizontal-original-quadrature.png": "be1104e2d0e24b5be89f330f5f39507fbd05dfab6536131414e6255ad1cf1762",
+    "polarization/vertical-original-real.png": "7b44dbd22cdeeb839c70964fd19cf36025106f3cf3bf40fe232776b42a9bf09c",
+    "polarization/vertical-original-quadrature.png": "4e981c8c2bbbc12e107da01f9a0791b9f15404b48c37c4ffb47a517d0e55e3b6",
+    "calibration/independent-polarization-channel-reference.json": "90093473cff4c4294851b2b6c8bd78ae1f3eeac5cb97a6f734533a6b7f2baf92",
+    "calibration/native-polarization-analyzer-standards.json": "77a1ea26949497d64984a742099949b44f802306ca6cb79f0c6c1e3e35d12633",
+    "calibration/independent-depth-polarization-sites.json": "89f040427d4f251dabb92aa4640b8165ff52ddf8bbb587407a3cd5c8e73fb9b1"
+  },
+  "same_inert_specimen": "J17-clear-inert-laminate",
+  "physically_captured_optical_reference_card": {
+    "separate_calibration_captures": [
+      {
+        "original_camera_asset": "calibration/detector-reference-00.png",
+        "purpose": "dark",
+        "recorded_input_photon_level": 0.0,
+        "original_camera_tick_msec": 610.0
+      },
+      {
+        "original_camera_asset": "calibration/detector-reference-01.png",
+        "purpose": "dark",
+        "recorded_input_photon_level": 0.0,
+        "original_camera_tick_msec": 643.6
+      },
+      {
+        "original_camera_asset": "calibration/detector-reference-02.png",
+        "purpose": "gain-fit",
+        "recorded_input_photon_level": 0.18,
+        "original_camera_tick_msec": 677.2
+      },
+      {
+        "original_camera_asset": "calibration/detector-reference-03.png",
+        "purpose": "gain-fit",
+        "recorded_input_photon_level": 0.45,
+        "original_camera_tick_msec": 710.8
+      },
+      {
+        "original_camera_asset": "calibration/detector-reference-04.png",
+        "purpose": "gain-fit",
+        "recorded_input_photon_level": 0.68,
+        "original_camera_tick_msec": 744.4
+      },
+      {
+        "original_camera_asset": "calibration/detector-reference-05.png",
+        "purpose": "gain-return",
+        "recorded_input_photon_level": 0.59,
+        "original_camera_tick_msec": 778.0
+      }
+    ]
+  },
+  "physical_optical_calibration_kind": "independent metrology acquisition series",
+  "lateral_optical_sample_sites": {
+    "laminate-22": 22,
+    "laminate-23": 23,
+    "laminate-24": 24,
+    "laminate-25": 25,
+    "laminate-26": 26,
+    "laminate-27": 27,
+    "laminate-28": 28,
+    "laminate-29": 29,
+    "laminate-30": 30,
+    "laminate-31": 31
+  },
+  "original_camera_physical_k_reference_lines": {
+    "measured_original_reference_lines": [
+      {
+        "physical_wavelength_standard_id": "inert-diode-line-0",
+        "original_native_peaks_file": "calibration/independent-reference-spectral-line-0.png",
+        "native_camera_search_columns": [
+          101,
+          134
+        ],
+        "actual_measured_standard_wavelength_nm": 851.0682280815021,
+        "role": "fit"
+      },
+      {
+        "physical_wavelength_standard_id": "inert-diode-line-1",
+        "original_native_peaks_file": "calibration/independent-reference-spectral-line-1.png",
+        "native_camera_search_columns": [
+          168,
+          201
+        ],
+        "actual_measured_standard_wavelength_nm": 837.6646295186273,
+        "role": "independent"
+      },
+      {
+        "physical_wavelength_standard_id": "inert-diode-line-2",
+        "original_native_peaks_file": "calibration/independent-reference-spectral-line-2.png",
+        "native_camera_search_columns": [
+          222,
+          255
+        ],
+        "actual_measured_standard_wavelength_nm": 826.6190152378778,
+        "role": "fit"
+      },
+      {
+        "physical_wavelength_standard_id": "inert-diode-line-3",
+        "original_native_peaks_file": "calibration/independent-reference-spectral-line-3.png",
+        "native_camera_search_columns": [
+          343,
+          376
+        ],
+        "actual_measured_standard_wavelength_nm": 801.8518568013002,
+        "role": "fit"
+      },
+      {
+        "physical_wavelength_standard_id": "inert-diode-line-4",
+        "original_native_peaks_file": "calibration/independent-reference-spectral-line-4.png",
+        "native_camera_search_columns": [
+          404,
+          437
+        ],
+        "actual_measured_standard_wavelength_nm": 789.4160444892048,
+        "role": "independent"
+      },
+      {
+        "physical_wavelength_standard_id": "inert-diode-line-5",
+        "original_native_peaks_file": "calibration/independent-reference-spectral-line-5.png",
+        "native_camera_search_columns": [
+          486,
+          519
+        ],
+        "actual_measured_standard_wavelength_nm": 772.471076678439,
+        "role": "fit"
+      },
+      {
+        "physical_wavelength_standard_id": "inert-diode-line-6",
+        "original_native_peaks_file": "calibration/independent-reference-spectral-line-6.png",
+        "native_camera_search_columns": [
+          631,
+          664
+        ],
+        "actual_measured_standard_wavelength_nm": 742.9673399458972,
+        "role": "fit"
+      },
+      {
+        "physical_wavelength_standard_id": "inert-diode-line-7",
+        "original_native_peaks_file": "calibration/independent-reference-spectral-line-7.png",
+        "native_camera_search_columns": [
+          691,
+          724
+        ],
+        "actual_measured_standard_wavelength_nm": 730.7831303737676,
+        "role": "independent"
+      }
+    ]
+  },
+  "actual_native_reference_optical_offset_mm": -0.08
+}

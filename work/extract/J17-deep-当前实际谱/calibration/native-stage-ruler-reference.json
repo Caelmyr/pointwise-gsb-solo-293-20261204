@@ -1,0 +1,71 @@
+{
+ "native_independent_front_surface_ruler_camera_asset": "calibration/original-visible-front-ruler.png",
+ "native_independently_gauged_surface_ruler_labels": [
+  {
+   "actual_native_ruler_marker_identity": "ruler-mark-00",
+   "independent_gauged_material_plane_coordinate_mm": 0.309655,
+   "original_native_ruler_mark_role": "fit",
+   "native_independent_camera_marker_crop_px": [
+    5,
+    7,
+    15,
+    17
+   ]
+  },
+  {
+   "actual_native_ruler_marker_identity": "ruler-mark-01",
+   "independent_gauged_material_plane_coordinate_mm": 0.837373,
+   "original_native_ruler_mark_role": "fit",
+   "native_independent_camera_marker_crop_px": [
+    22,
+    7,
+    32,
+    17
+   ]
+  },
+  {
+   "actual_native_ruler_marker_identity": "ruler-mark-02",
+   "independent_gauged_material_plane_coordinate_mm": 1.387314,
+   "original_native_ruler_mark_role": "held",
+   "native_independent_camera_marker_crop_px": [
+    39,
+    7,
+    49,
+    17
+   ]
+  },
+  {
+   "actual_native_ruler_marker_identity": "ruler-mark-03",
+   "independent_gauged_material_plane_coordinate_mm": 1.816437,
+   "original_native_ruler_mark_role": "fit",
+   "native_independent_camera_marker_crop_px": [
+    53,
+    7,
+    63,
+    17
+   ]
+  },
+  {
+   "actual_native_ruler_marker_identity": "ruler-mark-04",
+   "independent_gauged_material_plane_coordinate_mm": 2.2831200000000003,
+   "original_native_ruler_mark_role": "held",
+   "native_independent_camera_marker_crop_px": [
+    68,
+    7,
+    78,
+    17
+   ]
+  },
+  {
+   "actual_native_ruler_marker_identity": "ruler-mark-05",
+   "independent_gauged_material_plane_coordinate_mm": 3.044649,
+   "original_native_ruler_mark_role": "fit",
+   "native_independent_camera_marker_crop_px": [
+    92,
+    7,
+    102,
+    17
+   ]
+  }
+ ]
+}

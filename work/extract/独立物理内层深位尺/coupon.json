@@ -1,0 +1,57 @@
+{
+  "format": "coherecross-coupon-axis-gauge-v1",
+  "synthetic": true,
+  "lamp_optical_cohort": "J17 clear inert teaching laminate",
+  "instrument_reference_archive_sha256": "e43de94269e22fd23b35b2dbc86e981b628d5f4ce30f73be05196e1af92abfe3",
+  "independent_axis_mm_per_pixel": 0.010416666666666666,
+  "zero_x_px_from_independent_stage_mark": 9.0,
+  "independent_depth_expanded_error_mm": 0.004,
+  "material_labels_by_ruler_row": [
+    {
+      "id": "T1",
+      "row": 6,
+      "curve_use": "thin"
+    },
+    {
+      "id": "T2",
+      "row": 13,
+      "curve_use": "thin"
+    },
+    {
+      "id": "D1",
+      "row": 20,
+      "curve_use": "deep"
+    },
+    {
+      "id": "D2",
+      "row": 27,
+      "curve_use": "deep"
+    },
+    {
+      "id": "D3",
+      "row": 34,
+      "curve_use": "deep"
+    }
+  ],
+  "physical_offset_limits_mm": [
+    -0.12,
+    1.36
+  ],
+  "native_offset_tick_mm": 0.01,
+  "settle_deflection_error_bound_mm": 0.008,
+  "certified_mirror_usable_visibility_bounds_mm": [
+    0.19,
+    0.64
+  ],
+  "original_camera_Aline_map_by_coupon": [
+    44,
+    45,
+    46,
+    47,
+    48
+  ],
+  "original_inventory": {
+    "independent-depth-ruler-photo.png": "4754c4a3479e9e581d619a454e13c68d63df8d55341ea4c89e10bc1a015bdfde",
+    "independent-depth-ruler-support.png": "95c6f3e5ad317dd5285d42e457b8d55f58783f9342af68812617b4c9bd14245e"
+  }
+}

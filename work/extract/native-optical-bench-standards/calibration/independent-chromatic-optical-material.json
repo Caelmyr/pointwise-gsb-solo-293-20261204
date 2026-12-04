@@ -1,0 +1,10 @@
+{
+ "original_material_sample_points": [
+  {
+   "original_chromatic_coupon_id": "transparent-gauge-check-C",
+   "original_sample_Aline": 28,
+   "independent_material_gauge_thickness_mm": 0.2498,
+   "independent_gauge_absolute_error_mm": 0.00031
+  }
+ ]
+}

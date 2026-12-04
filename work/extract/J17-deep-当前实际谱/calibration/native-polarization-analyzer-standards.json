@@ -1,0 +1,52 @@
+{
+ "actual_independent_controlled_analyzer_exposures": [
+  {
+   "original_independent_physical_azimuth_id": "known-orientation-26",
+   "original_native_camera_station": 26,
+   "actual_independent_optical_linear_azimuth_degrees": 0.0,
+   "independently_observed_reference_optical_depth_mm": 0.373,
+   "original_independent_physical_retardance_rad": 0.0,
+   "native_analyzer_standard_role": "fit"
+  },
+  {
+   "original_independent_physical_azimuth_id": "known-orientation-27",
+   "original_native_camera_station": 27,
+   "actual_independent_optical_linear_azimuth_degrees": 90.0,
+   "independently_observed_reference_optical_depth_mm": 0.373,
+   "original_independent_physical_retardance_rad": 0.0,
+   "native_analyzer_standard_role": "fit"
+  },
+  {
+   "original_independent_physical_azimuth_id": "known-orientation-28",
+   "original_native_camera_station": 28,
+   "actual_independent_optical_linear_azimuth_degrees": 31.0,
+   "independently_observed_reference_optical_depth_mm": 0.373,
+   "original_independent_physical_retardance_rad": 0.0,
+   "native_analyzer_standard_role": "fit"
+  },
+  {
+   "original_independent_physical_azimuth_id": "known-orientation-29",
+   "original_native_camera_station": 29,
+   "actual_independent_optical_linear_azimuth_degrees": -37.0,
+   "independently_observed_reference_optical_depth_mm": 0.373,
+   "original_independent_physical_retardance_rad": 0.0,
+   "native_analyzer_standard_role": "held"
+  },
+  {
+   "original_independent_physical_azimuth_id": "known-orientation-30",
+   "original_native_camera_station": 30,
+   "actual_independent_optical_linear_azimuth_degrees": 14.0,
+   "independently_observed_reference_optical_depth_mm": 0.373,
+   "original_independent_physical_retardance_rad": 0.0,
+   "native_analyzer_standard_role": "fit"
+  },
+  {
+   "original_independent_physical_azimuth_id": "known-orientation-31",
+   "original_native_camera_station": 31,
+   "actual_independent_optical_linear_azimuth_degrees": 49.0,
+   "independently_observed_reference_optical_depth_mm": 0.373,
+   "original_independent_physical_retardance_rad": 0.0,
+   "native_analyzer_standard_role": "held"
+  }
+ ]
+}

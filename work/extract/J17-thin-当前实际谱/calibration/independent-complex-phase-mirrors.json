@@ -1,0 +1,32 @@
+{
+ "original_complex_reference_acquisitions": [
+  {
+   "independent_camera_Aline": 8,
+   "independent_one_way_optical_delay_mm": 0.138,
+   "original_phase_witness_id": "glass-reference-0",
+   "phase_standard_use": "fit",
+   "independent_physical_reference_fixture": "separate-step-micrometer"
+  },
+  {
+   "independent_camera_Aline": 9,
+   "independent_one_way_optical_delay_mm": 0.416,
+   "original_phase_witness_id": "glass-reference-1",
+   "phase_standard_use": "fit",
+   "independent_physical_reference_fixture": "separate-step-micrometer"
+  },
+  {
+   "independent_camera_Aline": 10,
+   "independent_one_way_optical_delay_mm": 0.538,
+   "original_phase_witness_id": "glass-reference-2",
+   "phase_standard_use": "held",
+   "independent_physical_reference_fixture": "separate-step-micrometer"
+  },
+  {
+   "independent_camera_Aline": 11,
+   "independent_one_way_optical_delay_mm": 0.672,
+   "original_phase_witness_id": "glass-reference-3",
+   "phase_standard_use": "held",
+   "independent_physical_reference_fixture": "separate-step-micrometer"
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "independently_scanned_true_quadrature_mirrors": [
+  {
+   "original_Aline": 12,
+   "independent_signed_optical_position_mm": 0.212,
+   "physical_quadrature_mirror_id": "independent-quadrature-mirror-12",
+   "original_capture_role": "calibrate"
+  },
+  {
+   "original_Aline": 13,
+   "independent_signed_optical_position_mm": -0.322,
+   "physical_quadrature_mirror_id": "independent-quadrature-mirror-13",
+   "original_capture_role": "calibrate"
+  },
+  {
+   "original_Aline": 14,
+   "independent_signed_optical_position_mm": 0.418,
+   "physical_quadrature_mirror_id": "independent-quadrature-mirror-14",
+   "original_capture_role": "hold"
+  },
+  {
+   "original_Aline": 15,
+   "independent_signed_optical_position_mm": -0.538,
+   "physical_quadrature_mirror_id": "independent-quadrature-mirror-15",
+   "original_capture_role": "hold"
+  }
+ ]
+}

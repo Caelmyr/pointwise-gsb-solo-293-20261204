@@ -1,0 +1,60 @@
+{
+ "original_camera_focus_sweep_observations": [
+  {
+   "original_camera_Aline_index": 33,
+   "original_native_focal_standard_role": "calibrate",
+   "observed_independent_mirror_optical_delay_mm": 0.20128000000000001,
+   "actual_independent_micrometer_focus_position_mm": -0.129,
+   "original_physical_focus_reference_id": "focus-mirror-33",
+   "independent_focus_position_scale_identity": "measured-head-scale-P9"
+  },
+  {
+   "original_camera_Aline_index": 34,
+   "original_native_focal_standard_role": "calibrate",
+   "observed_independent_mirror_optical_delay_mm": 0.20144,
+   "actual_independent_micrometer_focus_position_mm": -0.071,
+   "original_physical_focus_reference_id": "focus-mirror-34",
+   "independent_focus_position_scale_identity": "measured-head-scale-P9"
+  },
+  {
+   "original_camera_Aline_index": 35,
+   "original_native_focal_standard_role": "held",
+   "observed_independent_mirror_optical_delay_mm": 0.2016,
+   "actual_independent_micrometer_focus_position_mm": -0.032,
+   "original_physical_focus_reference_id": "focus-mirror-35",
+   "independent_focus_position_scale_identity": "measured-head-scale-P9"
+  },
+  {
+   "original_camera_Aline_index": 36,
+   "original_native_focal_standard_role": "calibrate",
+   "observed_independent_mirror_optical_delay_mm": 0.20176,
+   "actual_independent_micrometer_focus_position_mm": 0.018,
+   "original_physical_focus_reference_id": "focus-mirror-36",
+   "independent_focus_position_scale_identity": "measured-head-scale-P9"
+  },
+  {
+   "original_camera_Aline_index": 37,
+   "original_native_focal_standard_role": "held",
+   "observed_independent_mirror_optical_delay_mm": 0.20192000000000002,
+   "actual_independent_micrometer_focus_position_mm": 0.071,
+   "original_physical_focus_reference_id": "focus-mirror-37",
+   "independent_focus_position_scale_identity": "measured-head-scale-P9"
+  },
+  {
+   "original_camera_Aline_index": 38,
+   "original_native_focal_standard_role": "calibrate",
+   "observed_independent_mirror_optical_delay_mm": 0.20208,
+   "actual_independent_micrometer_focus_position_mm": 0.11,
+   "original_physical_focus_reference_id": "focus-mirror-38",
+   "independent_focus_position_scale_identity": "measured-head-scale-P9"
+  },
+  {
+   "original_camera_Aline_index": 39,
+   "original_native_focal_standard_role": "calibrate",
+   "observed_independent_mirror_optical_delay_mm": 0.20224,
+   "actual_independent_micrometer_focus_position_mm": 0.158,
+   "original_physical_focus_reference_id": "focus-mirror-39",
+   "independent_focus_position_scale_identity": "measured-head-scale-P9"
+  }
+ ]
+}

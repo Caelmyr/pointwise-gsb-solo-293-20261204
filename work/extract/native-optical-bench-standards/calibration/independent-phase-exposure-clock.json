@@ -1,0 +1,9 @@
+{
+ "recorded_clock_microseconds_per_pixel": 0.7,
+ "independent_exposure_channels": {
+  "real": 1,
+  "quadrature": 2,
+  "stationary": 3
+ },
+ "independently_measured_optical_state_coherence_limit_microseconds": 14.9
+}
